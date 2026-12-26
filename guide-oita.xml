@@ -1,0 +1,2057 @@
+<?xml version='1.0' encoding='utf-8'?>
+<tv generator-info-name="firstrepo/epg/grab_jcom.py" source-info-url="https://tvguide.myjcom.jp">
+  <channel id="OBS.jp" broadcast="terrestrial" service-id="61456" network-id="31794">
+    <display-name>OBS大分放送</display-name>
+    <display-name>3</display-name>
+  </channel>
+  <channel id="TOS.jp" broadcast="terrestrial" service-id="61464" network-id="31795">
+    <display-name>TOSテレビ大分</display-name>
+    <display-name>4</display-name>
+  </channel>
+  <channel id="OAB.jp" broadcast="terrestrial" service-id="61472" network-id="31796">
+    <display-name>OAB大分朝日放送</display-name>
+    <display-name>5</display-name>
+  </channel>
+  <programme start="20261225000000 +0900" stop="20261225005600 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24041">
+    <title lang="ja">news23[字]【最新】京成線脱線　事故車両の撤去始まる　運転再開はいつに?</title>
+    <desc lang="ja">自衛隊員暴行死　陸自OBも松本駐屯地内に立ち入り▽ミャンマー拠点の投資詐欺　リーダーの中国出身男を都内マンションで発見▽スポーツこの1年▽受刑者にもクリスマスを</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261225005600 +0900" stop="20261225012600 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24073">
+    <title lang="ja">氷の城壁　第27話　解氷[終][字]</title>
+    <desc lang="ja">湊を家に泊めたことが母親にバレてしまった小雪は、会話の中で自分がずっと心に抱えていた想いを伝える。</desc>
+    <category lang="ja">アニメ／特撮</category>
+  </programme>
+  <programme start="20261225012600 +0900" stop="20261225015600 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24069">
+    <title lang="ja">追放された転生重騎士はゲーム知識で無双する#26◆スーパーアニメイズムTURBO[終][字][デ]</title>
+    <desc lang="ja">Chapter 26「転生重騎士エルマ」▼4人の力を総動員し存在進化したダンジョンマスターの攻撃力を抑えるも攻略には届かない…エルマたちは残された最後の策に全てを賭ける!</desc>
+    <category lang="ja">アニメ／特撮</category>
+  </programme>
+  <programme start="20261225015600 +0900" stop="20261225022600 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24009">
+    <title lang="ja">テレビショッピング</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261225022600 +0900" stop="20261225025600 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24065">
+    <title lang="ja">ふわり愛〜ふわり どこまでも行く 愛と自由の旅〜</title>
+    <desc lang="ja">▼番組初の宮崎へ!鵜戸神宮で願いを込めて「運玉」を投げ入れる!▼レアでいただく骨付き地鶏焼き&amp;トマトの辛麺に感動</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261225025600 +0900" stop="20261225030100 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="23985">
+    <title lang="ja">お天気情報/クロージング</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261225030100 +0900" stop="20261225040000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24001">
+    <title lang="ja">※放送休止</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261225040000 +0900" stop="20261225041700 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24101">
+    <title lang="ja">オープニング</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261225041700 +0900" stop="20261225042000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24209">
+    <title lang="ja">年末スポーツナビ</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261225042000 +0900" stop="20261225045000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24113">
+    <title lang="ja">朝いちTVショッピング</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261225045000 +0900" stop="20261225052000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24109">
+    <title lang="ja">朝のTVショッピング</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261225052000 +0900" stop="20261225080000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24185">
+    <title lang="ja">THE　TIME,極寒のXマス年末は最強寒波▽SASUKE史上初のV3森本裕介生出演[字][デ]</title>
+    <desc lang="ja">京成線の脱線 一部運転見合わせ続く▽死亡陸尉にムチで50回超暴行か▽不正アクセスで競輪が全レース中止に▽貴重映像レコード大賞の歴史▽阿部寛&amp;永瀬廉を直撃</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261225080000 +0900" stop="20261225095500 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24161">
+    <title lang="ja">ラヴィット!MWL2026発表!全254回から珠玉の名シーン!今年最後の生放送!![字]</title>
+    <desc lang="ja">【最も忘れられないラヴィット=MWL】2026年254回放送の中から名場面トップ13を発表!1位は話題になったアノ人!▼各曜日レギュラー&amp;今年大活躍ゲストが集結</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261225095500 +0900" stop="20261225102000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24169">
+    <title lang="ja">おはようナイスキャッチ★年末年始の準備!正月の食品や縁起物インテリア</title>
+    <desc lang="ja">新年に揃えたい食品やアイテムを紹介▼鏡餅の形をした木製アートや干支をモチーフにしたペーパークラフトなど縁起物のインテリアが登場する</desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261225102000 +0900" stop="20261225105000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24129">
+    <title lang="ja">テレビ特選街</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261225105000 +0900" stop="20261225112000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24201">
+    <title lang="ja">昼めし旅★「あなたのご飯見せて下さい」を合い言葉に“昼めし旅"を敢行!!</title>
+    <desc lang="ja">▽茨城県ひたちなか市 味噌バターと鶏ささみの包み揚げ  ▽群馬県伊勢崎市 夏にぴったりのチャーハン!</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261225112000 +0900" stop="20261225113000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24141">
+    <title lang="ja">3分クッキング[字]【たっぷりフルーツのスコップショートケーキ】</title>
+    <desc lang="ja">60年以上に亘り「簡単、便利でおいしい家庭料理」を届ける長寿番組。定番からおもてなしのメニューまで、旬の食材を活かした献立をお届けします。</desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261225113000 +0900" stop="20261225135500 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24177">
+    <title lang="ja">ひるおび[字]クリスマスは冷たい雨さらに週末東京で雪!?さらにさらに年末寒波</title>
+    <desc lang="ja">クリスマスは冷たい雨さらに週末東京で雪!?さらにさらに年末寒波▽“台風"のシン常識スタジオご本人登場!?</desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261225135500 +0900" stop="20261225154000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24153">
+    <title lang="ja">ゴゴスマ</title>
+    <desc lang="ja">列島極寒!?土日に強い寒気流入…日本海側中心に大雪か　年末年始の移動注意▼鳥取県民はミーハー!?地元民回答!全国調査　(他)(予定)</desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261225154000 +0900" stop="20261225154600 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24121">
+    <title lang="ja">アレ・コレBOX</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261225154600 +0900" stop="20261225154900 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24137">
+    <title lang="ja">OBSニュース</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261225154900 +0900" stop="20261225171500 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24145">
+    <title lang="ja">Nスタ[字]　日比麻音子、南波雅俊、山内あゆが、あなたのパートナーに。</title>
+    <desc lang="ja">年末寒気が帰省直撃へ　警報級ドカ雪に警戒を　東京都心でもあす雪か▽特別防衛監察公表は▽死球・併殺・盗塁も　野球用語見直しに賛否▽おさい銭額No1県　ほか</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261225171500 +0900" stop="20261225175500 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24165">
+    <title lang="ja">イブニングプラス★あなたにとって今年は?▽正月食材の価格動向▽子ども性暴力防止法</title>
+    <desc lang="ja">天然の木を削り出して作る木軸ペンを紹介▽食品の値上げが続く中で正月食材の動向を探る▽子ども性暴力防止法が施行される▽新しい年にむけての準備作業を伝える</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261225175500 +0900" stop="20261225180000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24229">
+    <title lang="ja">ハッジパッジTV</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261225180000 +0900" stop="20261225213000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24213">
+    <title lang="ja">それって実際どうなの会 3時間半SP【年末気になる!体重のウワサ大検証】[字]</title>
+    <desc lang="ja">年末年始気になるウワサを徹底検証!【人気チェーン店で頼まれないメニューはある?】【ベジVSミートファースト　ザ・たっち双子検証】【卵料理は太らない?チャンが検証】</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261225213000 +0900" stop="20261225230400 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24217">
+    <title lang="ja">トーキング千鳥★クリスマスなのに大反省会SP!モナキ・おヨネの(秘)生態に千鳥爆笑!</title>
+    <desc lang="ja">おヨネ初出場の紅白でワケあってオムツ着用宣言?梅沢富美男がBTSで赤っ恥!山里が傷心の大悟を目撃!森香澄、レスリング鏡優翔、高橋成美…今年の顔が衝撃告白連発![字]</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261225230400 +0900" stop="20261225231000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24117">
+    <title lang="ja">OBSニュース</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261225231000 +0900" stop="20261225234000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24157">
+    <title lang="ja">A-Studio+【間寛平】家族&amp;村上ショージに取材!おなじみギャグ誕生(秘)話[解][字]</title>
+    <desc lang="ja">▽寛平を“じぃじ"と呼ぶキスマイメンバーとは!?▽村上ショージとのKOC2021挑戦▽家族&amp;テンダラーが明かす“過酷なアースマラソンの裏話"▽おなじみのギャグ誕生(秘)話</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261225234000 +0900" stop="20261226000800 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24197">
+    <title lang="ja">ララLIFE 大泉洋、日本人の心!演歌を唄う[字]</title>
+    <desc lang="ja">【MC】三村マサカズ(さまぁ〜ず)青木崇高
+演歌のこぶし回しに挑戦!プロから歌い方を学ぶ。
+三味線30挺と尺八の生演奏を背に名曲「望郷じょんから」を披露!</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261226000800 +0900" stop="20261226005300 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24173">
+    <title lang="ja">news23[字]特別防衛監察で初回の調査結果　小泉大臣の姿勢にも指摘</title>
+    <desc lang="ja">▽自衛隊員死亡　特別防衛監察で初回の調査結果　小泉大臣の姿勢にも指摘▽来年度予算案を閣議決定▽フィギュア日本一へ　女子SP三つ巴の戦い▽駅伝元日決戦の醍醐味</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261226005300 +0900" stop="20261226012300 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24221">
+    <title lang="ja">「東京リベンジャーズ」三天戦争編　第62話「Inherit the crown」【アニメイズム】</title>
+    <desc lang="ja">かつての仲間たちとともに新たなチームを立ち上げた、タケミチ。続けて千咒を誘いに行ったが、マイキーや三途が変わってしまったという出来事について聞かされる。</desc>
+    <category lang="ja">アニメ／特撮</category>
+  </programme>
+  <programme start="20261226012300 +0900" stop="20261226015300 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24205">
+    <title lang="ja">「東京リベンジャーズ」三天戦争編　第63話【アニメイズム】[終]</title>
+    <desc lang="ja">「The picaresque」「Let you down」「One foot in the grave」▼半間、三途、鶴蝶を主役とする三つの物語。半間は稀咲、三途はムーチョ、鶴蝶はサウスとの出会いとはーー</desc>
+    <category lang="ja">アニメ／特撮</category>
+  </programme>
+  <programme start="20261226015300 +0900" stop="20261226022300 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24149">
+    <title lang="ja">テレビショッピング</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261226022300 +0900" stop="20261226032300 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24225">
+    <title lang="ja">JNN協議会賞「崖縁　政治家かテレビか民主主義か」</title>
+    <desc lang="ja">選挙中に疑惑の音声データを入手しながら投票日前に報道できなかったテレビ局。政治的公平という壁の前でその判断は正しかったのか…。今、崖縁に立たされているのは誰?</desc>
+    <category lang="ja">ドキュメンタリー／教養</category>
+  </programme>
+  <programme start="20261226032300 +0900" stop="20261226032800 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24105">
+    <title lang="ja">お天気情報/クロージング</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261226032800 +0900" stop="20261226035500 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24133">
+    <title lang="ja">※放送休止</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261226035500 +0900" stop="20261226040000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24233">
+    <title lang="ja">オープニング</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261226040000 +0900" stop="20261226043000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24269">
+    <title lang="ja">テレビショッピング</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261226043000 +0900" stop="20261226050000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24273">
+    <title lang="ja">テレビショッピング</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261226050000 +0900" stop="20261226053000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24249">
+    <title lang="ja">テレビショッピング</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261226053000 +0900" stop="20261226054500 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24293">
+    <title lang="ja">JNNニュース[手][字]</title>
+    <desc lang="ja">最新のニュースをお送りします。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261226054500 +0900" stop="20261226073000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24297">
+    <title lang="ja">夜明けのラヴィット![字]</title>
+    <desc lang="ja">▼M-1優勝豪快キャプテン&amp;準優勝真空ジェシカ登場ビリビリ▼好きな歌姫世代差ランキング▼モナキ超超名曲は30選手権▼視聴者・出演者が厳選!今年の名シーン!
+</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261226073000 +0900" stop="20261226092500 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24313">
+    <title lang="ja">サタプラ[字]食の宝庫金沢で試してランキング★牛肉&amp;寒ブリが激ウマに!?家庭の裏ワザ</title>
+    <desc lang="ja">金沢名物カニ面&amp;能登牡蠣!冬のテイクアウトグルメ大調査★お取り寄せOK調味料!香り抜群生醤油&amp;泡ポン酢!?★羽田美智子&amp;前田敦子&amp;吉村界人&amp;小野花梨&amp;アルピー平子</desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261226092500 +0900" stop="20261226111500 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24301">
+    <title lang="ja">かぼすタイム★絶品鍋▼おんぱら大分・別府の人気宿特別プラン▼プレバト才能アリ展</title>
+    <desc lang="ja">寒さを吹き飛ばす!“あったか絶品鍋"特集▼大分県民必見!別府の人気宿特別プラン▼今年の個人的ニュースを街角インタビュー▼まほ画伯は才能アリ?プレバト展</desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261226111500 +0900" stop="20261226113000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24305">
+    <title lang="ja">KICK　OFF!　OITA★トリニータ・ファン感謝DAY▼リーグ戦振り返り</title>
+    <desc lang="ja">若手選手が恒例のパフォーマンスを披露した大分トリニータのファン感謝DAYの模様▼選手がリーグ戦を振り返る▼全国大会に出場する大分トリニータレディースの話題も</desc>
+    <category lang="ja">スポーツ</category>
+  </programme>
+  <programme start="20261226113000 +0900" stop="20261226114000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24237">
+    <title lang="ja">3分クッキング[字]【ミニピザマルゲリータとスティックチーズパイ】</title>
+    <desc lang="ja">60年以上に亘り「簡単、便利でおいしい家庭料理」を届ける長寿番組。定番からおもてなしのメニューまで、旬の食材を活かした献立をお届けします。</desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261226114000 +0900" stop="20261226114500 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24321">
+    <title lang="ja">日本遺産の旅物語【旅人たちの足跡残る悠久の石畳道(4)】</title>
+    <desc lang="ja">箱根峠から駿河湾を望み、三島へ下る西坂。山中城跡に残る障子堀や旧街道の松並木をたどり、箱根八里の西の端、三嶋大社の門前町として栄えた三島宿を訪ねます。</desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261226114500 +0900" stop="20261226120000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24257">
+    <title lang="ja">JNNニュース[字]</title>
+    <desc lang="ja">最新のニュースをお伝えします。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261226120000 +0900" stop="20261226140000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24325">
+    <title lang="ja">秘密のケンミンSHOW極SP【放送20年目突入】怒涛の大阪2時間SP[字]</title>
+    <desc lang="ja">大阪南北全然ちゃう問題!?コレがホンマのお好み焼き!ノリツッコミ&amp;イラチ&amp;オカン…ヒミツのOSAKAスペシャル!あの時きよしは何言うた?クイズ西川きよし王</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261226140000 +0900" stop="20261226155400 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24329">
+    <title lang="ja">大久保・川村の温泉タオル集め旅　第20弾★冬の絶景露天SP!</title>
+    <desc lang="ja">大久保佳代子&amp;川村エミコが栃木鬼怒川〜茨城大洗へ!旅の相棒は俳優「鈴木砂羽」!▼とろとろ美肌温泉▼日本三名瀑&amp;美味も満喫!ゴールなるか!?</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261226155400 +0900" stop="20261226160000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24469">
+    <title lang="ja">大分の底力</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">ドキュメンタリー／教養</category>
+  </programme>
+  <programme start="20261226160000 +0900" stop="20261226165000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24253">
+    <title lang="ja">報道特集[字]“私的訓練"特別防衛監察の行方▽イージス艦の深部を取材 安保三文書改定</title>
+    <desc lang="ja">“私的な訓練"をめぐり行われる特別防衛監察。問題点は明らかになるのか?過去の監察の当事者が実状を語る▽安保三文書で変わる防衛の前線。イージス艦の深部を取材した。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261226165000 +0900" stop="20261226165700 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24245">
+    <title lang="ja">OBSニュース</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261226165700 +0900" stop="20261226170000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24261">
+    <title lang="ja">[天]お天気情報</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261226170000 +0900" stop="20261226173000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24317">
+    <title lang="ja">ぺこもぐキッチン【JO1とキッチンで串カツパーティー】新しい定番串を考えよう!</title>
+    <desc lang="ja">JO1から河野純喜・與那城奨が参戦!串カツ界に新しいスターを生み出すべく揚げまくる!納豆…ゴーヤ…ピーマンの肉詰め…だし巻き卵…衝撃の美味しさの1本に出会う!</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261226173000 +0900" stop="20261226220000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24333">
+    <title lang="ja">ジョブチューン★スシロー年末特別ネタ&amp;5年ぶり!コンビニスイーツ3社ジャッジ![字][デ]</title>
+    <desc lang="ja">スシロー年末年始の特別ネタで勝負!史上初3度目の全品合格なるか▽5年ぶりコンビニTOP3社集結!セブンイレブン×ファミリーマート×ローソン珠玉のスイーツを一斉ジャッジ</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261226220000 +0900" stop="20261226235400 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24289">
+    <title lang="ja">情報7daysニュースキャスター[字]　速報!フィギュア日本一は?今夜は30分拡大SP</title>
+    <desc lang="ja">週末は警報級の大雪か▼フィギュア中井亜美・島田麻央・千葉百音▼小泉大臣「深く反省」▼SFの世界が現実に?人型ロボ掃除サービス 台湾が半導体に強い訳▼ぐんまちゃん</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261226235400 +0900" stop="20261226235700 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24309">
+    <title lang="ja">OBSニュース</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261226235700 +0900" stop="20261227000000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24241">
+    <title lang="ja">[天]お天気情報</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261227000000 +0900" stop="20261227003000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24281">
+    <title lang="ja">人生最高レストラン【岩田剛典】慶應卒の王子様キャラ崩壊!?ヤンチャ(秘)青春時代[解][字]</title>
+    <desc lang="ja">▼金髪メッシュにピアス!ハジけまくった高校デビュー▼内定蹴って芸能界へ…母の涙(秘)話▼EXILEと初対面で大ピンチ!?白タンクトップ事件▼やみつき!本格麻婆豆腐</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261227003000 +0900" stop="20261227014700 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24285">
+    <title lang="ja">プロ野球戦力外通告[字]〜野球を諦めきれない男たち〜</title>
+    <desc lang="ja">リーグ連覇に貢献した元オリックス阿部翔太に戦力外通告。元アイドルの妻と1歳の息子にもう1度ユニフォーム姿を…</desc>
+    <category lang="ja">スポーツ</category>
+  </programme>
+  <programme start="20261227014700 +0900" stop="20261227015700 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24337">
+    <title lang="ja">JNNニュース[字]</title>
+    <desc lang="ja">最新のニュースをお伝えします。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261227015700 +0900" stop="20261227022700 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24345">
+    <title lang="ja">あとはスターにお任せします★野生爆弾の予測不能旅</title>
+    <desc lang="ja">目指せ、山口県の魅?度ランキングTOP10入り!有名芸能人を呼び、とにかく山口県を楽しんで頂くことで、その魅力を発信する「あとはスターにお任せします。」。</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261227022700 +0900" stop="20261227032700 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24341">
+    <title lang="ja">JNN協議会賞「歩道・車道バラエティ　道との遭遇」[字]</title>
+    <desc lang="ja">名古屋市内、堀川誕生の裏で消えた川の暗渠道。川が流ていた場所を探すと…▼視聴者のメール情報を得て、絵葉書のトンネルを再調査</desc>
+    <category lang="ja">ドキュメンタリー／教養</category>
+  </programme>
+  <programme start="20261227032700 +0900" stop="20261227033200 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24277">
+    <title lang="ja">お天気情報/クロージング</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261227033200 +0900" stop="20261227035300 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24265">
+    <title lang="ja">※放送休止</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261227035300 +0900" stop="20261227041500 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24353">
+    <title lang="ja">オープニング</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261227041500 +0900" stop="20261227044500 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24385">
+    <title lang="ja">テレビショッピング</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261227044500 +0900" stop="20261227051500 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24389">
+    <title lang="ja">ジャパネットたかたテレビショッピング</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261227051500 +0900" stop="20261227054500 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24365">
+    <title lang="ja">テレビショッピング</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261227054500 +0900" stop="20261227061500 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24397">
+    <title lang="ja">マネして踊って!DANCE　TRAIN【ガラスの十代&amp;飾りじゃないのよ涙は】</title>
+    <desc lang="ja">昭和の名曲でマネして踊る30分!事前の準備は何も必要ありません!</desc>
+    <category lang="ja">趣味／教育</category>
+  </programme>
+  <programme start="20261227061500 +0900" stop="20261227064500 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24393">
+    <title lang="ja">日本のチカラ ♯497 「もう一度走りたい 〜5つの障がいと生きる〜」[字]</title>
+    <desc lang="ja">福井県の鶴崎陸太さん(24)。高校時代、脳内出血で駅伝の練習中に突然倒れ「目を覚ます可能性はゼロに近い」と言われます。5か月後に少しずつ意識を取り戻しましたが…</desc>
+    <category lang="ja">趣味／教育</category>
+  </programme>
+  <programme start="20261227064500 +0900" stop="20261227070000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24373">
+    <title lang="ja">JNNニュース[手]</title>
+    <desc lang="ja">最新のニュースをお伝えします。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261227070000 +0900" stop="20261227080000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24429">
+    <title lang="ja">健康カプセル!ゲンキの時間SP[解][字]【年末年始にエキスパート直伝!正月太り攻略法】</title>
+    <desc lang="ja">2026年の締めくくりは1時間スペシャル。そのテーマは、誰もが陥りがちな「正月太り」。少しの工夫で無理なく実践できる正月太りの攻略法などを教えてもらいます。</desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261227080000 +0900" stop="20261227095400 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24357">
+    <title lang="ja">サンデーモーニング[字]スポーツ1年「総喝」▽陸自“私的訓練"で新情報に小泉大臣は…</title>
+    <desc lang="ja">過去最大150兆円超“高市氏肝いり"予算とは?▽命は救えなかったのか…「私的訓練」の“暴行現場"にもう一人の自衛隊員▽小泉大臣に「特別速報」でも“実態想像できず"</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261227095400 +0900" stop="20261227163000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24409">
+    <title lang="ja">報道の日2026　解禁!あのニュースの舞台裏〜キーパーソンが明かす新事実〜[字]</title>
+    <desc lang="ja">今年の重大ニュースの舞台裏に迫る6時間半生放送!情報漏洩から物価高、イラン攻撃やAI問題など独自取材!膳場&amp;井上がM!LK曽野&amp;純烈酒井らとお届けします!</desc>
+    <category lang="ja">ニュース／報道</category>
+    <icon src="https://tvguide.myjcom.jp/monomedia/sirc/480000/486962/image/8620154487ee82c19498c943d48c09c3.jpg" />
+  </programme>
+  <programme start="20261227163000 +0900" stop="20261227170000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24401">
+    <title lang="ja">『アオのハコ』Season2　#12　私の彼氏は[終][字]</title>
+    <desc lang="ja">青さが胸を衝く青春部活ラブストーリー、待望のTVアニメSeason2</desc>
+    <category lang="ja">アニメ／特撮</category>
+  </programme>
+  <programme start="20261227170000 +0900" stop="20261227173000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24405">
+    <title lang="ja">日5「夜桜さんちの大作戦」　#51「夜桜さんちの大作戦」[終][字][デ]</title>
+    <desc lang="ja">夜桜家のアルバムのわずかな違和感に気づく凶一郎。当時その場にいたはずの百が、なぜかどの動画からも消されていたのだ!解析を進め、ついに百が残した映像が再生され…!?</desc>
+    <category lang="ja">アニメ／特撮</category>
+  </programme>
+  <programme start="20261227173000 +0900" stop="20261227180000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24369">
+    <title lang="ja">Nスタ[字]　パラオ大統領が語った“日本との関係"と“気候変動"</title>
+    <desc lang="ja">この日のニュースをまとめてお伝えします。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261227180000 +0900" stop="20261227210000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24413">
+    <title lang="ja">坂上&amp;指原のつぶれない店[字]47都道府県で大行列!地元で噂の愛され繁盛店グランプリ</title>
+    <desc lang="ja">煮豚を丸ごと揚げた大阪新名物ニブカツをACEes浮所が絶賛!タルタルに溺れる福岡(秘)弁当!森七菜が川崎の超激辛麺に挑戦!?「山口のTDL」で石原伸晃が珍食リポ連発!?</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261227210000 +0900" stop="20261227230500 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24417">
+    <title lang="ja">大泉サンドの年2会★家族のために年末年始大買い出し!コストコ&amp;ビックカメラ[字][デ]</title>
+    <desc lang="ja">妻や子どもたちに頼まれた商品を大泉サンドが買い出し!▼コストコの商品が全部タダ!?地獄への落とし穴が…▼ビックカメラで値段当て対決!勝者は100万円分の家電!</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261227230500 +0900" stop="20261227233500 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24361">
+    <title lang="ja">情熱大陸【今村聖奈/競馬騎手▽女性初G1制覇!相棒ジュウリョクピエロと目指す夢】</title>
+    <desc lang="ja">[字]競馬界のニューヒロイン!今年5月に競馬界最高峰G1レースを女性騎手として初めて制覇。人生を大きく変えてくれた相棒「ジュウリョクピエロ」と共に挑む大舞台!</desc>
+    <category lang="ja">ドキュメンタリー／教養</category>
+  </programme>
+  <programme start="20261227233500 +0900" stop="20261227234500 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24421">
+    <title lang="ja">JNNニュース[字]</title>
+    <desc lang="ja">最新のニュースをお伝えします。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261227234500 +0900" stop="20261228001500 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24425">
+    <title lang="ja">KOBELCOスポーツスペシャル花園魂(ソウル)!全国高校ラグビー大会ハイライト</title>
+    <desc lang="ja">【1回戦】花園での熱戦や名シーン、出場選手や支えてきた家族や仲間の思い…汗、涙、絆ー聖地「花園」で輝く高校生ラガーマンたちの魂(ソウル)をお伝えします◆田中史朗(他)</desc>
+    <category lang="ja">スポーツ</category>
+  </programme>
+  <programme start="20261228001500 +0900" stop="20261228020900 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24433">
+    <title lang="ja">吉田類の酒場放浪記　韓国初上陸SP★港町・釜山の人情酒場を飲み歩く!</title>
+    <desc lang="ja">やってきたのは、番組初となる韓国・釜山▼実は類さんも韓国を訪れるのは人生初めて▼TBS・日比麻音子アナウンサーとともに韓国を初放浪する</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261228020900 +0900" stop="20261228030300 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24437">
+    <title lang="ja">ドラマ「九条の大罪」　第1話　片足の値段</title>
+    <desc lang="ja">異端の弁護士・九条間人が追求するのは、常に依頼人の利益。うらぶれた街の片隅で、彼は"法"と"道徳"を切り離し、どんな厄介な事件も最善の結果へと導いていく。</desc>
+    <category lang="ja">ドラマ</category>
+  </programme>
+  <programme start="20261228030300 +0900" stop="20261228035700 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24441">
+    <title lang="ja">ドラマ「九条の大罪」　第2話　弱者の一分</title>
+    <desc lang="ja">異端の弁護士・九条間人が追求するのは、常に依頼人の利益。うらぶれた街の片隅で、彼は"法"と"道徳"を切り離し、どんな厄介な事件も最善の結果へと導いていく。</desc>
+    <category lang="ja">ドラマ</category>
+  </programme>
+  <programme start="20261228035700 +0900" stop="20261228040200 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24381">
+    <title lang="ja">お天気情報/クロージング</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261228040200 +0900" stop="20261228044500 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24377">
+    <title lang="ja">※放送休止</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261228044500 +0900" stop="20261228045000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24477">
+    <title lang="ja">オープニング</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261228045000 +0900" stop="20261228052000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24481">
+    <title lang="ja">朝のTVショッピング</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261228052000 +0900" stop="20261228080000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24493">
+    <title lang="ja">THE　TIME,[字][デ]</title>
+    <desc lang="ja">安住紳一郎が明るく楽しく丁寧に、そして正直にお伝えします!</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261228080000 +0900" stop="20261228110000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24509">
+    <title lang="ja">『VIVANT』実写邦画第3位&amp;興収130億突破記念SPエディション前編[字]</title>
+    <desc lang="ja">乃木&amp;野崎&amp;薫、あのバルカでの出会いは偶然ではなかった!映画VIVANTのキーパーソン柚木薫の行動完全追跡!初出しキャストコメント収録のSP編集版!</desc>
+    <category lang="ja">ドラマ</category>
+  </programme>
+  <programme start="20261228110000 +0900" stop="20261228111000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24513">
+    <title lang="ja">JNNニュース[字]</title>
+    <desc lang="ja">最新のニュースをお伝えします。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261228111000 +0900" stop="20261228140000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24517">
+    <title lang="ja">『VIVANT』実写邦画第3位&amp;興収130億突破記念SPエディション前編[字]</title>
+    <desc lang="ja">乃木&amp;野崎&amp;薫、あのバルカでの出会いは偶然ではなかった!映画VIVANTのキーパーソン柚木薫の行動完全追跡!初出しキャストコメント収録のSP編集版!</desc>
+    <category lang="ja">ドラマ</category>
+  </programme>
+  <programme start="20261228140000 +0900" stop="20261228141000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24561">
+    <title lang="ja">3分クッキング[字]【イタリアンミートローフ】</title>
+    <desc lang="ja">60年以上に亘り「簡単、便利でおいしい家庭料理」を届ける長寿番組。定番からおもてなしのメニューまで、旬の食材を活かした献立をお届けします。</desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261228141000 +0900" stop="20261228143500 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24557">
+    <title lang="ja">おはようナイスキャッチ★【中継】正月食品を一挙紹介!豊後牛&amp;寿司&amp;刺身</title>
+    <desc lang="ja">トキハ本店「お正月食品大会」会場から中継▼正月に欠かせない数の子やかまぼこ、食卓を豪華に彩る高級肉やカニ、刺身の盛り合わせを紹介</desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261228143500 +0900" stop="20261228153000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24521">
+    <title lang="ja">ニカソーpresents　目指せちゃんぴおん!限界突破別府ツアー[再]</title>
+    <desc lang="ja">極寒の鶴見岳で開催された“がまん大会"にちゃんぴおんずが参戦名物過酷競技に挑戦!▼芸人の意地と根性で大会に旋風を巻き起こす!?</desc>
+    <category lang="ja">ドキュメンタリー／教養</category>
+  </programme>
+  <programme start="20261228153000 +0900" stop="20261228154500 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24553">
+    <title lang="ja">Nスタ[字]</title>
+    <desc lang="ja">最新のニュースをお伝えします。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261228154500 +0900" stop="20261228180000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24525">
+    <title lang="ja">今夜6時…ザ・イロモネア年末SPの出場権争奪バトル!「ザ・ゴールドラッシュ」開幕</title>
+    <desc lang="ja">[字]ウンナンMC伝説のお笑いバトル「ザ・イロモネア」が年末に再び復活!その出場権をかけた若手予選会!Mー1&amp;キングオブコントなど賞レース常連芸人たち20組が大集結!</desc>
+    <category lang="ja">バラエティ</category>
+    <icon src="https://tvguide.myjcom.jp/monomedia/sirc/480000/486884/image/4e2b2fe12cfc0f556f2bb9db1f25f237.jpg" />
+  </programme>
+  <programme start="20261228180000 +0900" stop="20261228213000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24529">
+    <title lang="ja">ザ・イロモネア2026年末SP★内村絶叫!大波乱…失格者&amp;奇跡の100万円が出る</title>
+    <desc lang="ja">[字]レインボー、ジェラードン、紅しょうが、アンガ、劇団ひとり、見取り図、ハナコ、錦鯉、コットン、EXIT、友近が参戦!18年ぶりTIMがあの大物芸人とタッグで挑む</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261228213000 +0900" stop="20261228230000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24533">
+    <title lang="ja">テレビ×ミセス★和田アキ子「あの鐘を鳴らすのはあなた」&amp;今年の名曲コラボSP[字]</title>
+    <desc lang="ja">Mrs. GREEN APPLEが様々なものとコラボするバラエティ★レジェンド和田アキ子と豪華歌唱!ツッパリ対決!★2026年名曲コラボも一気見せ★若井つり堀も</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261228230000 +0900" stop="20261229000000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24537">
+    <title lang="ja">クレイジージャーニー☆番組史上最も危険なゴンザレス旅!エクアドル完結編![字]</title>
+    <desc lang="ja">設楽驚愕!「過去一ヤバイ!」丸山ゴンザレスが殺人発生率3年連続南米1位!エクアドルの世界一危険なスラムで銃撃?▽巨大刑務所完成で悪化する治安の実態に迫る!</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261229000000 +0900" stop="20261229001000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24541">
+    <title lang="ja">JNNニュース[字]</title>
+    <desc lang="ja">最新のニュースをお伝えします。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261229001000 +0900" stop="20261229004000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24505">
+    <title lang="ja">KOBELCOスポーツスペシャル花園魂(ソウル)!全国高校ラグビー大会ハイライト</title>
+    <desc lang="ja">【1回戦】花園での熱戦や名シーン、出場選手や支えてきた家族や仲間の思い…汗、涙、絆ー聖地「花園」で輝く高校生ラガーマンたちの魂(ソウル)をお伝えします◆田中史朗(他)</desc>
+    <category lang="ja">スポーツ</category>
+  </programme>
+  <programme start="20261229004000 +0900" stop="20261229011000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24565">
+    <title lang="ja">あとはスターにお任せします★KOC王者・ジェラードンの山口旅</title>
+    <desc lang="ja">目指せ、山口県の魅?度ランキングTOP10入り!有名芸能人を呼び、とにかく山口県を楽しんで頂くことで、その魅力を発信する「あとはスターにお任せします。」。</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261229011000 +0900" stop="20261229020400 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24545">
+    <title lang="ja">ドラマ「九条の大罪」　第3話　弱者の一分2</title>
+    <desc lang="ja">異端の弁護士・九条間人が追求するのは、常に依頼人の利益。うらぶれた街の片隅で、彼は"法"と"道徳"を切り離し、どんな厄介な事件も最善の結果へと導いていく。</desc>
+    <category lang="ja">ドラマ</category>
+  </programme>
+  <programme start="20261229020400 +0900" stop="20261229030400 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24549">
+    <title lang="ja">フランス紀行　吉瀬美智子の素顔のままで</title>
+    <desc lang="ja">憧れのモン・サン・ミシェルへ▼フランス一人旅▼ヴェルサイユ宮殿〜モネが愛した庭園〜ノルマンディ地方を巡り、祈りの聖地へ</desc>
+    <category lang="ja">ドラマ</category>
+  </programme>
+  <programme start="20261229030400 +0900" stop="20261229030900 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24489">
+    <title lang="ja">お天気情報/クロージング</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261229030900 +0900" stop="20261229041500 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24485">
+    <title lang="ja">※放送休止</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261229041500 +0900" stop="20261229042000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24569">
+    <title lang="ja">オープニング</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261229042000 +0900" stop="20261229045000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24581">
+    <title lang="ja">朝いちTVショッピング</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261229045000 +0900" stop="20261229052000 +0900" channel="OBS.jp" broadcast="terrestrial" service-id="61456" event-id="24577">
+    <title lang="ja">朝のTVショッピング</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261224235900 +0900" stop="20261225005400 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3032">
+    <title lang="ja">木曜ドラマ「ダウト -15年目の復讐-」最終話【黒幕の正体…姉弟の決断】[終][字][デ]</title>
+    <desc lang="ja">連続殺人犯コウモリに親を奪われた姉弟。
+15年の時を経て、止まっていた事件が再び動き出すー
+総勢30名の容疑者候補!
+嘘にまみれた真実…“コウモリ”は誰だ!?</desc>
+    <category lang="ja">ドラマ</category>
+  </programme>
+  <programme start="20261225005400 +0900" stop="20261225005900 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3033">
+    <title lang="ja">トスキータイム</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261225005900 +0900" stop="20261225012900 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3034">
+    <title lang="ja">らんま１／２【抱きしめてTONIGHT】[字]</title>
+    <desc lang="ja">乱馬とあかね、そして個性豊かなキャラクターたちが繰り広げるドタバタ格闘ラブコメディー、ここに開幕!</desc>
+    <category lang="ja">アニメ／特撮</category>
+  </programme>
+  <programme start="20261225012900 +0900" stop="20261225015900 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3085">
+    <title lang="ja">太田和彦のふらり旅 新居酒屋百選【大分県由布・別府市で、名湯と銘酒を堪能】#2[字]</title>
+    <desc lang="ja">大分県由布・別府市で、名湯と銘酒を堪能</desc>
+  </programme>
+  <programme start="20261225015900 +0900" stop="20261225022900 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3036">
+    <title lang="ja">ディノスTHEストア</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261225022900 +0900" stop="20261225023200 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3037">
+    <title lang="ja">ミッドナイトウェザー</title>
+    <desc lang="ja">最新のお天気情報をお伝えします。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261225023200 +0900" stop="20261225023600 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3038">
+    <title lang="ja">クロージング</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261225023600 +0900" stop="20261225041000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3766">
+    <title lang="ja">日テレNEWS24</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261225041000 +0900" stop="20261225041500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3045">
+    <title lang="ja">オープニング</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261225041500 +0900" stop="20261225044500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3046">
+    <title lang="ja">テレビショッピング</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261225044500 +0900" stop="20261225045000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3047">
+    <title lang="ja">おはよう天気</title>
+    <desc lang="ja">最新の天気情報をお伝えします。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261225045000 +0900" stop="20261225052000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3048">
+    <title lang="ja">テレビショッピング</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261225052000 +0900" stop="20261225055000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3049">
+    <title lang="ja">Oha!4▽クリスマスで盛り上がる米・ＮＹから生中継▽吉沢亮</title>
+    <desc lang="ja">▽脱線事故「押上線」２５日か２６日中の再開目指す▽”私的訓練”背後から集中的に暴行▽Mrs. GREEN APPLE▽ディーン・フジオカ▽おすすめ“羊スポット”</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261225055000 +0900" stop="20261225075500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3050">
+    <title lang="ja">ZIP!寒波襲来か積雪急増で帰省影響/岡田准一・松坂桃李・仲野太賀スタジオ生出演</title>
+    <desc lang="ja">金曜は阿部亮平▽京成線切断で撤去続く▽岡田准一＆松坂桃李＆仲野太賀に水卜と阿部が生で迫る円卓トーク▽中村倫也初カレンダーブックに込めた思い▽猪狩蒼弥スープ調査</desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261225075500 +0900" stop="20261225090000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3052">
+    <title lang="ja">めざましテレビ【NiziU生歌唱/キラビトスゴ技SP/わんこ大賞】</title>
+    <desc lang="ja">ぽかぽかXmas…イルミベストショット▼1.2億円強盗致傷23歳男を逮捕…関与は▼島田中井千葉が決戦▼NiziUが生歌唱▼キラビトスゴ技ＳＰ▼年末恒例わんこ大賞</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261225090000 +0900" stop="20261225095000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3053">
+    <title lang="ja">ノンストップ！▼空から見たイブの夜景！スーパームーンも出現！▼ちいかわも登場[字]</title>
+    <desc lang="ja">空から見たイブの夜景スーパームーンも出現</desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261225095000 +0900" stop="20261225105000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3054">
+    <title lang="ja">オー！マイゴッド！ヒロミ発！究極の塩むすびが食べたい！塩＆米の神が最強タッグ[字]</title>
+    <desc lang="ja">ヒロミ発案・究極の塩むすびが食べたい！のオーダーに塩の神と米の神がタッグを組んで至高にして究極の塩むすびが完成！塩の奥深さにヒロミ・孝太郎も感動!</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261225105000 +0900" stop="20261225112000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3055">
+    <title lang="ja">簡単！楽々！めぐり習慣大公開</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261225112000 +0900" stop="20261225112500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3056">
+    <title lang="ja">Toskeyのタネ</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261225112500 +0900" stop="20261225113000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3057">
+    <title lang="ja">トスキー体操</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261225113000 +0900" stop="20261225114700 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3058">
+    <title lang="ja">FNN TOS Live News days[字]</title>
+    <desc lang="ja">クリスマスは極寒に…今季最強寒波が週末襲来▽“1.2億円スプレー強盗”盗難車運転の男逮捕…奪われた現金の行方は▽京成電鉄で脱線事故…事故原因で新事実は</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261225114700 +0900" stop="20261225135000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3059">
+    <title lang="ja">ぽかぽか【投扇興トーナメント2026冬▽連覇を狙う柳葉敏郎!豪華ゲストが参戦】[字]</title>
+    <desc lang="ja">投扇興で真剣トーナメント対決！前回王者チーム柳葉に増子敦貴&amp;ROIROMらが下剋上を狙う▽初出場矢田亜希子＆百田夏菜子ら高得点なるか▽投扇興大好き！真飛＆犬飼も</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261225135000 +0900" stop="20261225145000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3269">
+    <title lang="ja">金曜ミステリークラブ!!!出川哲朗殺人事件[字]</title>
+    <desc lang="ja">出川哲朗が殺された！？「金田一少年」原作者からの挑戦状▼スタジオで考察！人情派刑事二宮が謎に挑む</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261225145000 +0900" stop="20261225154300 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3061">
+    <title lang="ja">ジャパネットたかた生放送テレビショッピング</title>
+    <desc lang="ja">佐世保の自社スタジオからお届けするテレビショッピング！期間限定商品をお得に手にする大チャンス！旬な商品をご紹介します！届いたその日からあなたの生活が変わる!</desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261225154300 +0900" stop="20261225154500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3062">
+    <title lang="ja">ガイド</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261225154500 +0900" stop="20261225165000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3063">
+    <title lang="ja">イット！【極寒！「雨のクリスマス」明日から“最強寒気”で列島大荒れ】[字]</title>
+    <desc lang="ja">３日連続でスプレー強盗▼小泉防衛大臣何語る隊員死亡で問題解明は▼「ヤマトリノ」初公判▼巨大えび天人気も年越しそばピンチ</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261225165000 +0900" stop="20261225190000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3064">
+    <title lang="ja">ゆ〜わくワイド▼大分市中心部で楽しむ自分へのごほうび旅！▼ことしも残り１週間[字]</title>
+    <desc lang="ja">大分市中心部で楽しむ自分へのごほうび旅▼犬と猫の魅力を大特集▼ことしも残り１週間各地で迎春準備進む▼回顧おおいた2026「映像で振り返る四季」</desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261225190000 +0900" stop="20261225215200 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3066">
+    <title lang="ja">全日本フィギュアスケート選手権2026 男女ショート▼島田・中井・千葉再び![字][デ]</title>
+    <desc lang="ja">ミライ、覚醒。男女ともに誰が勝っても初優勝！新王者誕生へ運命のショート開幕！千葉百音・中井亜美・島田麻央、佐藤駿・三浦佳生・中田璃士らが大阪で激突!</desc>
+    <category lang="ja">スポーツ</category>
+  </programme>
+  <programme start="20261225215200 +0900" stop="20261225215800 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3067">
+    <title lang="ja">タイムレスマン このあとすぐ![字]</title>
+    <desc lang="ja">timeleszメンバー一丸となって「とにかく何事にも全力で、汗をかく！」をコンセプトに、涙あり・笑いあり・汗たくさんの様々な企画に全力で挑戦!</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261225215800 +0900" stop="20261225225200 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3068">
+    <title lang="ja">タイムレスマン 北海道アンテナショップ貴重完売グルメトップ５を当てろ！名物続々[字]</title>
+    <desc lang="ja">いくら・鮭・スイーツなど北の味が登場！絶品幻スイーツ＆伝説の麺！大人気コロッケ・白飯止まらない海鮮ご飯のお供も…ギャル曽根&amp;KOC王者ジェラードン参戦</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261225225200 +0900" stop="20261225225500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3069">
+    <title lang="ja">天気予報</title>
+    <desc lang="ja">最新の天気情報をお伝えします。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261225225500 +0900" stop="20261225230000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3070">
+    <title lang="ja">日本の轍[字]</title>
+    <desc lang="ja">この番組は日本各地にある道の歴史を紹介します。その道に隠された先人達の想い、守られ続けている伝統、受け継がれてきた技、そこには後世に伝えたい轍物語があります。</desc>
+    <category lang="ja">趣味／教育</category>
+  </programme>
+  <programme start="20261225230000 +0900" stop="20261226000000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3234">
+    <title lang="ja">さんま御殿!!傑作選！フィギュアスケート祭！坂本花織(秘)ピンチ＆浅田姉妹ライバル心[字]</title>
+    <desc lang="ja">引退＆結婚発表の坂本花織がさんまと初対面！高橋成美がイケメンスケーターへ２５年越し愛の告白にスタジオ騒然！浅田舞が今だから話せる妹・真央とのバチバチな関係とは?</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261226000000 +0900" stop="20261226000900 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3071">
+    <title lang="ja">ウマ飯!#12</title>
+    <desc lang="ja">焼うどん？そーっすね（埼玉）</desc>
+  </programme>
+  <programme start="20261226000900 +0900" stop="20261226004000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3072">
+    <title lang="ja">news zero[字]</title>
+    <desc lang="ja">金曜zeroは…ニュースの「当事者の声」を。スポーツの「圧巻の一瞬」を。そして“誰かの1日”を見つめる「1/365」をお届けします。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261226004000 +0900" stop="20261226011000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3073">
+    <title lang="ja">おかべろ 祝１０周年、フット後藤＆麒麟川島[字]</title>
+    <desc lang="ja">5週連続!10周年SP!トップは「フット・後藤」&amp;「麒麟・川島」
+尖った若手時代からＭ−１、転機となったひな壇での挫折…
+人気ＭＣに上り詰めるまでの軌跡とは?</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261226011000 +0900" stop="20261226014000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3074">
+    <title lang="ja">さんまのお笑い向上委員会▼趣味無し妻なし持病あり！孤独なおじさん錦鯉渡辺を救え[字]</title>
+    <desc lang="ja">趣味無し・妻なし・持病あり・孤独なおじさん錦鯉渡辺を救え！戦友マシンガンズ・ヤーレンズが渡辺の異常な生態を報告！タイムマシーン３号の向上盗作疑惑!?</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261226014000 +0900" stop="20261226021000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3075">
+    <title lang="ja">シューイチ×映画SUKIYAKI〜岡田准一&amp;仲野太賀 ニューヨーク音楽旅〜</title>
+    <desc lang="ja">岡田准一がＮＹの公園でピアノ生演奏！現地ジャズミュージシャンと夢のセッション▼仲野太賀と語る知られざる映画撮影(秘)話▼約300人と「上を向いて歩こう」感動大合唱!</desc>
+    <category lang="ja">映画</category>
+  </programme>
+  <programme start="20261226021000 +0900" stop="20261226030500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3235">
+    <title lang="ja">人生得する!?ヒヒヒな非常識ホラン＆指原に岸谷蘭丸など５人が新常識プレゼン[再][字]</title>
+    <desc lang="ja">かつて非常識だとされていたことが時を経て“常識”となり世界を変えた【寝る前のスマホはＯＫ】【赤ちゃん言葉でコミュ力向上】５人の天才が得する非常識論を熱烈プレゼン</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261226030500 +0900" stop="20261226030800 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3076">
+    <title lang="ja">ミッドナイトウェザー</title>
+    <desc lang="ja">最新のお天気情報をお伝えします。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261226030800 +0900" stop="20261226031200 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3077">
+    <title lang="ja">クロージング</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261226031200 +0900" stop="20261226041000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3767">
+    <title lang="ja">日テレNEWS24</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261226041000 +0900" stop="20261226041500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3092">
+    <title lang="ja">オープニング</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261226041500 +0900" stop="20261226042000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3093">
+    <title lang="ja">おはよう天気</title>
+    <desc lang="ja">最新の天気情報をお伝えします。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261226042000 +0900" stop="20261226045000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3094">
+    <title lang="ja">テレビショッピング</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261226045000 +0900" stop="20261226045500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3095">
+    <title lang="ja">TOSからのお知らせ</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261226045500 +0900" stop="20261226052500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3096">
+    <title lang="ja">テレビショッピング</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261226052500 +0900" stop="20261226055500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3097">
+    <title lang="ja">ちびまる子ちゃん【まるちゃん 自転車の練習をする】[字][解]</title>
+    <desc lang="ja">【ありがとう！原作４０周年記念 みんなと一緒にさくらももこ原作まつり】
+「まるちゃん 自転車の練習をする」の巻</desc>
+    <category lang="ja">アニメ／特撮</category>
+  </programme>
+  <programme start="20261226055500 +0900" stop="20261226060000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3098">
+    <title lang="ja">トスキータイム</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261226060000 +0900" stop="20261226065500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3236">
+    <title lang="ja">SHOWチャンネル 大人の社会科見学ＳＰ伊勢神宮の秘密を学ぶ[再][字]</title>
+    <desc lang="ja">伊勢神宮の秘密を学ぶ！櫻井羽鳥小峠吉村が伊勢志摩巡る社会科見学▽生田斗真・広瀬アリスら豪華ドラマ出演者達がクイズ対決で盛り上がる</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261226065500 +0900" stop="20261226083000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3238">
+    <title lang="ja">オモウマい店 傑作選[字]</title>
+    <desc lang="ja">日本全国のオモてなしすぎでオモしろいウマい店を紹介する「オモウマい店」2026年に出会った全国のオモウマい店をまとめてご紹介!!人気店主が続々登場!!</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261226083000 +0900" stop="20261226095500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3099">
+    <title lang="ja">土曜はナニする！？ 年末ドン・キホーテ！最強(秘)グルメ★竹中直人＆永尾柚乃の旅[字][デ]</title>
+    <desc lang="ja">年末に大活躍！ドン・キホーテでお買い物バトル！超オススメ鍋の素＆箸が止まらぬご飯のお供＆爆売れ(秘)お菓子も！★竹中直人＆永尾柚乃が年の差６０歳の仲良しレトロ旅へ！</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261226095500 +0900" stop="20261226102500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3100">
+    <title lang="ja">なおみ農園[再][字]</title>
+    <desc lang="ja">財前家の冷凍庫徹底解剖！▽必見！美味しく食べる冷凍保存術！傷みやすい野菜は○○して冷凍！シイタケにはアレをまぶして冷凍！▽冷凍庫のモノだけでご馳走完成!</desc>
+    <category lang="ja">趣味／教育</category>
+  </programme>
+  <programme start="20261226102500 +0900" stop="20261226103000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3101">
+    <title lang="ja">トスキー体操</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261226103000 +0900" stop="20261226112500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3230">
+    <title lang="ja">九州報道ＳＰ 武田真一のニュースの現場2026</title>
+    <desc lang="ja">武田真一が九州のニュースの現場に！混迷の福岡県議会であの県議直撃！熊本地震で被災したふるさとを写し続ける高校生の思いとは。別府ひき逃げ殺人事件の容疑者の行方は?</desc>
+    <category lang="ja">ドキュメンタリー／教養</category>
+  </programme>
+  <programme start="20261226112500 +0900" stop="20261226114500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3239">
+    <title lang="ja">突破ファイル▼スグやる課ＶＳ駅前占拠する悪魔軍団</title>
+    <desc lang="ja">街に棲みつかれたら超厄介!?スグやる課が今社会問題化している駅前占拠する３万の大群と激突!</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261226114500 +0900" stop="20261226115000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3102">
+    <title lang="ja">O!TAめじろオシ</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">ドキュメンタリー／教養</category>
+  </programme>
+  <programme start="20261226115000 +0900" stop="20261226120000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3103">
+    <title lang="ja">FNN TOS Live News days[字]</title>
+    <desc lang="ja">週末の昼も「ライブニュース デイズ」をお見逃しなく。民放で最大級の全国ネットワークを持つFNNの記者が取材したニュースをお届けします。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261226120000 +0900" stop="20261226155400 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3240">
+    <title lang="ja">祝さんま御殿30年目突入SP所&amp;爆笑問題&amp;手越M!LK塩崎スター集結で笑い納め[字]</title>
+    <desc lang="ja">芦田愛菜＆佐々木希＆仲間由紀恵＆広瀬すず&amp;高市早苗首相&amp;YOSHIKI…お宝映像大放出!大好評企画・レア名字VSメジャー名字&amp;最強2世が家庭の秘密を暴露で親乱入</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261226155400 +0900" stop="20261226160000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3243">
+    <title lang="ja">トスキー体操</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261226160000 +0900" stop="20261226172500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3242">
+    <title lang="ja">FNN九州・沖縄 報道スペシャル2026【宮根誠司が2026年のニュース深掘り】</title>
+    <desc lang="ja">九州・沖縄の2026年を総決算!ニュースが大きく報じられた「その瞬間」だけでなく、今、現場や当事者はどうなっているのか、ＭＣ宮根誠司さんとともに伝えます。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261226172500 +0900" stop="20261226173000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3104">
+    <title lang="ja">トスキータイム</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261226173000 +0900" stop="20261226175500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3105">
+    <title lang="ja">FNN TOS Live News イット![字]</title>
+    <desc lang="ja">週末に起きたニュース＆スポーツを一挙紹介。どこよりも早く正確な内容を、そして注目の話題の深掘りも！社会を映し未来を探るニュース番組をお届けします</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261226175500 +0900" stop="20261226180000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3106">
+    <title lang="ja">あしたのお天気</title>
+    <desc lang="ja">最新の天気情報をお伝えします。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261226180000 +0900" stop="20261226183000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3107">
+    <title lang="ja">MUSIC FAIR【2026ミュージックフェア名演集】[字][解]</title>
+    <desc lang="ja">長渕「とんぼ」鈴木×堂本「違う、そうじゃない」今井×中島「PRIDE」亀梨×JI BLUE河野・高塚「ワインレッドの心」太田裕美さん追悼「さらばシベリア鉄道」</desc>
+    <category lang="ja">音楽</category>
+  </programme>
+  <programme start="20261226183000 +0900" stop="20261226190000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3108">
+    <title lang="ja">名探偵コナン「三十一島の殺人（解決）」[字]</title>
+    <desc lang="ja">絶海の孤島で発生した連続殺人。犯人は、島に閉じ込められた者たちの中にいる。これまでの捜査で手掛かりは出揃った。果たして“三十一島の殺人”の真犯人は誰なのかーー。</desc>
+    <category lang="ja">アニメ／特撮</category>
+  </programme>
+  <programme start="20261226190000 +0900" stop="20261226225400 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3109">
+    <title lang="ja">嗚呼!!みんなの動物園 ４時間ＳＰ池崎×らぶちゃん最終回＆相葉トリミングinNY[字]</title>
+    <desc lang="ja">サンシャイン池崎が預かる目の見えない天才保護猫らぶちゃん最終回ＳＰ！最後の人なれのために相葉雅紀が池崎家にお泊まり！▽渡辺直美と相葉トリミングｉｎニューヨーク!</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261226225400 +0900" stop="20261226230000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3110">
+    <title lang="ja">天気予報</title>
+    <desc lang="ja">最新の天気情報をお伝えします。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261226230000 +0900" stop="20261226233000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3111">
+    <title lang="ja">アナザースカイ森香澄サンフランシスコ！どん底からあざと女王へ！知られざる道のり[字]</title>
+    <desc lang="ja">令和のあざと女王はいかにして誕生したのか？知られざる挫折を告白…名物クラムチャウダーに即興ピアノ、高級ホテルでの写真集撮影…さらに驚きのアーティストデビュー!</desc>
+    <category lang="ja">ドキュメンタリー／教養</category>
+  </programme>
+  <programme start="20261226233000 +0900" stop="20261226235500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3112">
+    <title lang="ja">サクサクヒムヒム【開運ＳＰ】行きたくなる!2027年の最強パワースポット大公開[字]</title>
+    <desc lang="ja">富士山がパワースポットと言われる所以は女神様！？そもそもパワースポットって何？神秘的絶景や神社参拝の豆知識!2027年未年に訪れたい運気爆上げな未神社を紹介!</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261226235500 +0900" stop="20261227002500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3308">
+    <title lang="ja">NNNスポーツ＆ニュース[字]</title>
+    <desc lang="ja">最新のスポーツ情報＆ニュース</desc>
+    <category lang="ja">スポーツ</category>
+  </programme>
+  <programme start="20261227002500 +0900" stop="20261227005500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3113">
+    <title lang="ja">おかべろ 私生活激白、フット後藤＆麒麟川島[字]</title>
+    <desc lang="ja">5週連続!10周年SP!今週も「フット・後藤」&amp;「麒麟・川島」
+吉本を代表するMCに上り詰めた衝撃秘話が続々!
+一方、家では居場所がない？パパ芸人の悲哀が…。</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261227005500 +0900" stop="20261227010000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3114">
+    <title lang="ja">年末天気予報</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261227010000 +0900" stop="20261227031000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3245">
+    <title lang="ja">土曜プレミアム・爆笑そっくりものまね紅白歌合戦スペシャル2026秋[字]</title>
+    <desc lang="ja">榊原郁恵が令和版もしもシリーズ＆ミセス大森そっくり大集結＆顔と声が別人！？脳バグ企画＆名曲ドリームカバー＆秒で笑えるショート＆激似顔そっくりさん登場!</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261227031000 +0900" stop="20261227031300 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3116">
+    <title lang="ja">ミッドナイトウェザー</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261227031300 +0900" stop="20261227031700 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3117">
+    <title lang="ja">クロージング</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261227031700 +0900" stop="20261227043000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3768">
+    <title lang="ja">日テレNEWS24</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261227043000 +0900" stop="20261227043500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3119">
+    <title lang="ja">オープニング</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261227043500 +0900" stop="20261227044000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3120">
+    <title lang="ja">おはよう天気</title>
+    <desc lang="ja">最新の天気情報をお伝えします。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261227044000 +0900" stop="20261227051000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3121">
+    <title lang="ja">テレビショッピング</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261227051000 +0900" stop="20261227051500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3122">
+    <title lang="ja">２４時間テレビリポート[字]</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">福祉</category>
+  </programme>
+  <programme start="20261227051500 +0900" stop="20261227054500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3123">
+    <title lang="ja">テレビショッピング</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261227054500 +0900" stop="20261227061500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3124">
+    <title lang="ja">それいけ！アンパンマン「あめふりアメちゃんとザーマス・ボンド・他」[字][解]</title>
+    <desc lang="ja">「あめふりアメちゃんとザーマス・ボンド」
+「黒バラ女王とフルーツの島」</desc>
+    <category lang="ja">アニメ／特撮</category>
+  </programme>
+  <programme start="20261227061500 +0900" stop="20261227063000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3125">
+    <title lang="ja">NNNニュースサンデー[手]</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">福祉</category>
+  </programme>
+  <programme start="20261227063000 +0900" stop="20261227070000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3126">
+    <title lang="ja">ポケットモンスター【ナヴィはライジングボルテッカーズ！】</title>
+    <desc lang="ja">広大なポケットモンスターの世界を舞台にリコとロイの新たな冒険が始まる！ふたりを待ち受ける出会い、そして運命とは─!?これは冒険を通じて大事な何かを「見つける」物語</desc>
+    <category lang="ja">アニメ／特撮</category>
+  </programme>
+  <programme start="20261227070000 +0900" stop="20261227073000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3127">
+    <title lang="ja">朱色の仮面 第１２話「秤聯隊」[字]</title>
+    <desc lang="ja">立ち向かえ。強大な敵にーー。己の運命にーー。仮面バトルファンタジー、開幕!</desc>
+    <category lang="ja">アニメ／特撮</category>
+  </programme>
+  <programme start="20261227073000 +0900" stop="20261227095500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3128">
+    <title lang="ja">シューイチラーメンマニアが厳選！くりぃむ有田が選ぶ今年の１杯▼箱根駅伝注目校[字][デ]</title>
+    <desc lang="ja">全日本フィギュア優勝は？▼帰省時に喜ばれるお土産特集▼コスメ＆家電！超お得福袋を増田が取材▼駒澤大学・藤田監督語る箱根駅伝</desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261227095500 +0900" stop="20261227100000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3129">
+    <title lang="ja">Vang　vasagey!!</title>
+    <desc lang="ja">バサジィ大分の試合情報やイベント情報、気になる選手の素顔などが満載！サポーター必見のマストプログラム!!</desc>
+    <category lang="ja">スポーツ</category>
+  </programme>
+  <programme start="20261227100000 +0900" stop="20261227111500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3246">
+    <title lang="ja">かのサンド◆大波乱！？屋形船でハゼ釣り対決＆江戸の風情！深川で下町グルメ旅[再][字]</title>
+    <desc lang="ja">伊達みきお念願の釣り対決！ガチ対決で大波乱▼屋形船の絶品ステーキ＆揚げたて江戸前天ぷら▼下町の珈琲店で発見！名物店主の(秘)趣味に狩野英孝が大興奮!</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261227111500 +0900" stop="20261227114500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3131">
+    <title lang="ja">ミラモンGOLD[字]</title>
+    <desc lang="ja">ミライに羽ばたく金のタマゴ応援番組。特別編！感動をありがとう!2026年世界で活躍したミラモン出身アスリートSP!中井亜美選手・大橋信選手など続々登場</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261227114500 +0900" stop="20261227115000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3132">
+    <title lang="ja">トスキータイム</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261227115000 +0900" stop="20261227120000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3133">
+    <title lang="ja">FNN TOS Live News days[字]</title>
+    <desc lang="ja">週末の昼も「ライブニュース デイズ」をお見逃しなく。民放で最大級の全国ネットワークを持つFNNの記者が取材したニュースをお届けします。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261227120000 +0900" stop="20261227130100 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3134">
+    <title lang="ja">開運！なんでも鑑定団【新発見！寺山修司の直筆原稿＆人間国宝の茶碗に驚き値】[字]</title>
+    <desc lang="ja">15万円で購入した【人間国宝・荒川豊蔵】の茶碗に驚き値▼激レア！エラー10円札&amp;万延大判&amp;戦前の記念切手▼直筆原稿193枚!寺山修司の直筆原稿にスタジオ騒然</desc>
+    <category lang="ja">ドキュメンタリー／教養</category>
+  </programme>
+  <programme start="20261227130100 +0900" stop="20261227135600 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3135">
+    <title lang="ja">上沼・高田のクギズケ！ 年末笑い納め！上沼節が炸裂▽高田が鶴橋を突撃取材[字]</title>
+    <desc lang="ja">夫への不満爆発＆義実家トラブル…上沼が一刀両断！▽豪華ゲストとの爆笑トーク▽上沼歌謡SHOW開幕▽高田純次&amp;アントニーが究極の2択を街角調査&amp;一発録り歌唱に挑戦</desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261227135600 +0900" stop="20261227140000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3136">
+    <title lang="ja">トスキータイム</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261227140000 +0900" stop="20261227143000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3137">
+    <title lang="ja">笑点座布団１０枚！獲ったのは？ふかわりょう、懐かしのネタ！宮川花子さん映像[字][解]</title>
+    <desc lang="ja">演芸は、ふかわりょうが一世を風靡したあのネタを披露！座布団１０枚は○○さん！注目の賞品は？秘蔵映像…ありがとう宮川花子さん。過去の「笑点」出演シーンを一部お届け</desc>
+    <category lang="ja">劇場／公演</category>
+  </programme>
+  <programme start="20261227143000 +0900" stop="20261227144000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3138">
+    <title lang="ja">ガチトリニータ ミニ#125</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">スポーツ</category>
+  </programme>
+  <programme start="20261227144000 +0900" stop="20261227160000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3247">
+    <title lang="ja">競馬BEAT 【有馬記念】今年の総決算!超豪華グランプリ▽阪神Ｖ戦士＆名伯楽登場</title>
+    <desc lang="ja">３世代のダービー馬激突！武豊や今村聖奈が導くＧI馬も参戦▽注目！阪神・岩崎優投手の本命は？▽細江純子元騎手のパドックイチオシ発表▽特別企画！５万円馬券プレゼント</desc>
+    <category lang="ja">スポーツ</category>
+  </programme>
+  <programme start="20261227160000 +0900" stop="20261227172500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3231">
+    <title lang="ja">FBS女子プロチャレンジゴルフ[字]</title>
+    <desc lang="ja">大会史上、空前の大混戦！池に笑い、バーディーに沸く、波乱と興奮のスキンズマッチ!</desc>
+    <category lang="ja">スポーツ</category>
+  </programme>
+  <programme start="20261227172500 +0900" stop="20261227173000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3139">
+    <title lang="ja">博士は今日も嫉妬する 人生が楽しくなる最新テクノロジー[字]</title>
+    <desc lang="ja">最新技術の研究に没頭するがなかなかうまくいかない…そんな博士が思わず嫉妬する明日が楽しくなる最新テクノロジーをご紹介！！▽発熱するコンクリート</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261227173000 +0900" stop="20261227175500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3140">
+    <title lang="ja">FNN TOS Live News イット![字]</title>
+    <desc lang="ja">週末に国内外で起きたニュース＆スポーツを一挙紹介。最新天気も合わせてどこよりも早く正確な内容でお届けします。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261227175500 +0900" stop="20261227180000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3141">
+    <title lang="ja">あしたのお天気</title>
+    <desc lang="ja">最新の天気情報をお伝えします。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261227180000 +0900" stop="20261227183000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3142">
+    <title lang="ja">満天☆青空レストラン 深海の宝石・金目鯛！門脇麦と極上炙り＆煮付け&amp;パエリア[字]</title>
+    <desc lang="ja">神奈川県真鶴町で見つけた極上食材は、脂のり桁違いで濃厚な旨みがとろける深海の宝石「金目鯛」！釣り好き・門脇麦と絶品フルコースを堪能!</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261227183000 +0900" stop="20261227190000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3143">
+    <title lang="ja">サザエさん【磯野家、ぽかぽか選手権／激突！父さん対カツオ ほか】[字][解][デ]</title>
+    <desc lang="ja">▽磯野家、ぽかぽか選手権
+▽激突！父さん対カツオ
+▽調子に乗れないマスオさん</desc>
+    <category lang="ja">アニメ／特撮</category>
+  </programme>
+  <programme start="20261227190000 +0900" stop="20261227215400 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3144">
+    <title lang="ja">イッテQ豪華SP!!祭り宮川手越▼アイナ初出演で熱唱▼出川女子会▼オーシャンズ[字]</title>
+    <desc lang="ja">宮川手越がベルギー巨大カボチャ船レース▼アイナジエンド初出演！極寒アイスランド氷河＆大滝で魂の歌声収録▼出川女子会▼オーシャンズ▼家族で笑おう!!豪華3時間SP</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261227215400 +0900" stop="20261227220000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3145">
+    <title lang="ja">天気予報</title>
+    <desc lang="ja">最新の天気情報をお伝えします。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261227220000 +0900" stop="20261227235500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3146">
+    <title lang="ja">特命リサーチ20XX藤原竜也・鈴鹿央士・黒木メイサ・関水渚・池田鉄洋が科学調査[字]</title>
+    <desc lang="ja">伝説の科学調査番組が22年ぶり復活!▼ドパガキ増殖!?現代の罠▼個人情報流出時代の最新犯罪▼不老不死は実現できる!?最新科学▼AI開発で人類滅亡のシナリオをドラマ化</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261227235500 +0900" stop="20261228002500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3309">
+    <title lang="ja">NNNスポーツ＆ニュース[字]</title>
+    <desc lang="ja">日曜日の最新スポーツ情報＆ニュース</desc>
+    <category lang="ja">スポーツ</category>
+  </programme>
+  <programme start="20261228002500 +0900" stop="20261228012500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3147">
+    <title lang="ja">Ｘ秒後の新世界裏お母さん力が高い“占いの母”選手権！浮気を見抜く究極の質問とは[字]</title>
+    <desc lang="ja">過去の名作&amp;放送を見送った新世界SP!陣内智則の嘘っぽいエピソードの真偽検証!30分の病院結婚式に秘められた想い…偉人も実践!?究極のダイエット方法を公開!</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261228012500 +0900" stop="20261228013000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3148">
+    <title lang="ja">年末天気予報</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261228013000 +0900" stop="20261228034000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3249">
+    <title lang="ja">有吉弘行のスキマ芸能ニュースアワード!【M!LK曽野(秘)告白!】[字]</title>
+    <desc lang="ja">今年大きなニュースのスキマで話題になった芸能ニュース大賞が今夜決定！▼Ａぇ！佐野謎の衝撃行動▼M!LK曽野自分のギャラに滅!▼森香澄入社前秘蔵写真▼29人大集結</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261228034000 +0900" stop="20261228034300 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3149">
+    <title lang="ja">ミッドナイトウェザー</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261228034300 +0900" stop="20261228034700 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3150">
+    <title lang="ja">クロージング</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261228034700 +0900" stop="20261228044000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3769">
+    <title lang="ja">日テレNEWS24</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261228044000 +0900" stop="20261228044500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3158">
+    <title lang="ja">オープニング</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261228044500 +0900" stop="20261228045000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3159">
+    <title lang="ja">おはよう天気</title>
+    <desc lang="ja">最新の天気情報をお伝えします。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261228045000 +0900" stop="20261228052000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3160">
+    <title lang="ja">テレビショッピング</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261228052000 +0900" stop="20261228055000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3270">
+    <title lang="ja">ダイブツのイマダ！ 高岡市の願い！アリゲーターガー捕獲大作戦</title>
+    <desc lang="ja">初の行政からの願い！公園のお掘りに潜む外来種・アリゲーターガーを捕獲するため釣り人が集結！そしてカメラの前に姿を現した大型の魚…お堀を守るのはイマダ!</desc>
+  </programme>
+  <programme start="20261228055000 +0900" stop="20261228075500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3161">
+    <title lang="ja">ZIP!</title>
+    <desc lang="ja">▽最新のニュース、エンタメ、トレンドなど「時事性のある情報」に加え、ZIP!独自の「オリジナルコンテンツ」も多数用意し、日本の朝に「見たい」をお届けします!</desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261228075500 +0900" stop="20261228080000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3163">
+    <title lang="ja">トスキータイム</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261228080000 +0900" stop="20261228090000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3164">
+    <title lang="ja">全日本オカンＧＰ スーパーオカンに大密着▼令和の１０人大家族▼子供と涙の絆物語[字]</title>
+    <desc lang="ja">都心ド真ん中で子供８人を育てる令和の大家族オカン、深夜２時起床でトラック運転ギャルオカン…過酷だけど家族が大好き！我流節約料理＆育児法まで年末総力密着</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261228090000 +0900" stop="20261228095000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3165">
+    <title lang="ja">なんぼのモンダイ 宮根誠司＆菊池風磨が送る実録マネークイズ▽水害&amp;なりすまし[字]</title>
+    <desc lang="ja">宮根誠司と菊池風磨が初タッグを組む実録マネーバラエティー。「それ、なんぼ？」を切り口にニュースの裏のリアルなお金事情を再現ドラマとクイズで深掘りする!</desc>
+    <category lang="ja">ドキュメンタリー／教養</category>
+  </programme>
+  <programme start="20261228095000 +0900" stop="20261228105000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3166">
+    <title lang="ja">開運！なんでも鑑定団【〜中編〜】[再]</title>
+    <desc lang="ja">＜目利き王決定戦＞今田・あの・アンガ田中が真剣勝負■棚橋弘至の引退衣装にド級値</desc>
+    <category lang="ja">ドキュメンタリー／教養</category>
+  </programme>
+  <programme start="20261228105000 +0900" stop="20261228105500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3167">
+    <title lang="ja">トスキータイム</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261228105500 +0900" stop="20261228112500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3421">
+    <title lang="ja">ずっと、この町で・・・ 〜大火災から１年 佐賀関は〜[解][字][多]</title>
+    <desc lang="ja">関あじ・関さばで知られる大分市佐賀関を大火が襲ってから１年。自宅を失いながらも漁を再開した漁師の思いは…。愛する古里で生きていこうとする住民たちの日々を追った。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261228112500 +0900" stop="20261228113000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3168">
+    <title lang="ja">トスキー体操</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261228113000 +0900" stop="20261228114700 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3278">
+    <title lang="ja">FNN TOSニュース[字]</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261228114700 +0900" stop="20261228125000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3170">
+    <title lang="ja">ライフタイムアタック〜最速で人生得する!?RTA〜▼最速炒飯▼倍速オーケストラ[字]</title>
+    <desc lang="ja">★なにわ藤原・加藤史帆も驚き！？日常生活の最速を検証▼町中華料理人が最速炒飯作り▼オーケストラが倍速で演奏▼カレーうどん…次の電車までに食べ切れる!?</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261228125000 +0900" stop="20261228135000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3171">
+    <title lang="ja">有田哲平のシビれる出題▼話芸×芸能人の好きな物を融合した新感覚トーク&amp;クイズ![字]</title>
+    <desc lang="ja">芸能人が好きな物を熱弁＆クイズ出題▼timelesz原が語る堂本光一の驚愕の舞台裏習慣▼カズレーザーのドラクエの真実▼ヒコロヒーのパリス・ヒルトン伝説</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261228135000 +0900" stop="20261228151500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3232">
+    <title lang="ja">ダイショースペシャル ホークス納会ゴルフ2026[字]</title>
+    <desc lang="ja">ホークス選手がゴルフ場で真剣勝負！▽中村晃へ牧原・川瀬が愛を叫ぶ▽柳町・正木・廣瀬の慶応３兄弟があるある対決▽ＭＣ上茶谷がタレントばりの大回し!?</desc>
+    <category lang="ja">スポーツ</category>
+  </programme>
+  <programme start="20261228151500 +0900" stop="20261228164500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3271">
+    <title lang="ja">芸能人が本気で考えた！ドッキリＧＰ 元太丸ボムマジ爆発&amp;白羽挑戦W忍者SP[字]</title>
+    <desc lang="ja">ボムマジ爆発にトラビス松田・前田敦子・松本まりか参戦！ボムバーマン４号も初登場▼土佐兄弟卓也にリモコン１万本▼白羽忍者が史上最高難易度ミッションに挑む</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261228164500 +0900" stop="20261228174500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3272">
+    <title lang="ja">坂上どうぶつ王国 余命２ヵ月の飼い主…１５年連れ添ったワンコと涙の別れ[字]</title>
+    <desc lang="ja">余命２ヵ月の宣告を受けた飼い主と１５年連れ添った愛犬の涙の別れ…そして感動の再会▼さかがみ家の三銃士！兄弟のように育ってきた３匹がお別れ!?</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261228174500 +0900" stop="20261228180000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3172">
+    <title lang="ja">FNN TOSニュース[字]</title>
+    <desc lang="ja">最新ニュースをお届けします。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261228180000 +0900" stop="20261228225400 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3250">
+    <title lang="ja">今年イチバン聴いた歌▽M!LKちゃんみなタイムレス集結▽米津玄師インタビュー[字][デ]</title>
+    <desc lang="ja">ミュージックアワード年間TOP100発表!M!LKセカオワHANA集結▽橋本環奈歌唱!沢尻エリカも▽岡田准一×仲野太賀NYロケ▽90年代00年代今年聴いた曲は?</desc>
+    <category lang="ja">音楽</category>
+  </programme>
+  <programme start="20261228225400 +0900" stop="20261228230000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3176">
+    <title lang="ja">天気予報</title>
+    <desc lang="ja">最新の天気情報をお伝えします。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261228230000 +0900" stop="20261228235900 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3178">
+    <title lang="ja">news zero[字]</title>
+    <desc lang="ja">藤井貴彦＆櫻井翔が、大切なニュースを「長く、深く」。今起きているニュースを「速報とライブ映像」で届けます。夜11時、明日を迎えるきっかけに…</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261228235900 +0900" stop="20261229005400 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3273">
+    <title lang="ja">閉じ込めサバイバルTheWalls▽EBiDANラップ王vsクロちゃん[字]</title>
+    <desc lang="ja">松丸＆村重が仕掛ける新感覚ゲーム▽クロちゃん、岡野陽一…クセ者たちのドロドロ心理戦に元局アナの人格も崩壊!?▽EBiDANラップ王×五輪スピード女王×冷徹クイズ王</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261229005400 +0900" stop="20261229005900 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3285">
+    <title lang="ja">年末天気予報</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261229005900 +0900" stop="20261229012900 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3181">
+    <title lang="ja">news zero×映画「SUKIYAKI 上を向いて歩こう」特別版 岡田准一</title>
+    <desc lang="ja">岡田准一が俳優として集大成と語る作品の撮影に120日密着「SUKIYAKI上を向いて
+歩こう」では天才音楽家を熱演！自らピアノ演奏を担った理由とは…</desc>
+    <category lang="ja">ドキュメンタリー／教養</category>
+  </programme>
+  <programme start="20261229012900 +0900" stop="20261229015900 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3597">
+    <title lang="ja">第105回全国高校サッカー選手権大会 開会式・開幕戦ハイライト</title>
+    <desc lang="ja">今夏のW杯の熱狂から、冬は高校サッカーへ！全国各地の激戦を勝ち抜いた48代表校が、聖地・国立に集結!!魂の選手宣誓で3683校の頂点を目指す熱い冬が開幕！▽開幕戦</desc>
+    <category lang="ja">スポーツ</category>
+  </programme>
+  <programme start="20261229015900 +0900" stop="20261229035900 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3289">
+    <title lang="ja">真剣遊戯!THEバトルSHOW★SnowMan渡辺&amp;向井軍vs出川軍2時間SP[字]</title>
+    <desc lang="ja">大人気ゴチャ文字＆２択生き残りＱ「国立ライブより緊張」しょっぴー辻ちゃん美肌秘訣トーク「〇〇を飲め」＆金メダリスト対決！向井バックダンサー拒否され事件</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261229035900 +0900" stop="20261229040200 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3182">
+    <title lang="ja">ミッドナイトウェザー</title>
+    <desc lang="ja">最新のお天気情報をお伝えします。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261229040200 +0900" stop="20261229040600 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3183">
+    <title lang="ja">クロージング</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261229040600 +0900" stop="20261229044000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="4021">
+    <title lang="ja">日テレNEWS24</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261229044000 +0900" stop="20261229044500 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3185">
+    <title lang="ja">オープニング</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261229044500 +0900" stop="20261229045000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3186">
+    <title lang="ja">おはよう天気</title>
+    <desc lang="ja">最新の天気情報をお伝えします。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261229045000 +0900" stop="20261229052000 +0900" channel="TOS.jp" broadcast="terrestrial" service-id="61464" event-id="3187">
+    <title lang="ja">テレビショッピング</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261224231500 +0900" stop="20261225001500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11162">
+    <title lang="ja">アメトーーク!　12月30日は年末6時間SP[字]</title>
+    <desc lang="ja">豪華企画4本立て… (1)運動神経悪い芸人　(2)歳末!家電芸人　(3)さんまvs売れっ子若手芸人　(4)笑いの祭典!アメトーーク大賞2026　
+★SP直前…昨年の名シーンを大公開</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261225001500 +0900" stop="20261225003000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11163">
+    <title lang="ja">熱冬!高校バスケ デイリーハイライト 〜SoftBank ウインターカップ2026〜[字]</title>
+    <desc lang="ja">高校バスケ最高峰の大会『SoftBank ウインターカップ2026』
+試合をダイジェストで伝えるほか、高校生たちの思いなど日本で一番“熱い冬"をお届け!</desc>
+    <category lang="ja">スポーツ</category>
+  </programme>
+  <programme start="20261225003000 +0900" stop="20261225010000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11164">
+    <title lang="ja">有吉クイズ[字]</title>
+    <desc lang="ja">有吉弘行も解答者&amp;謎の私生活密着で禁断クイズも!
+解答者がプライベートを切り売りしたり、体を張ってクイズを出題!</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261225010000 +0900" stop="20261225015000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11165">
+    <title lang="ja">有吉ぃぃeeeee!【24時間桃鉄】衝撃フィナーレ!過酷なドロドロ長期戦を制すのは?</title>
+    <desc lang="ja">▼24時間の戦い…ついに決着▼"僕たちは本当に眠いんです"22時間プレイし続ける井口&amp;丹生に有吉が…▼これはヤバい!全員驚がくミラクルプレイ連発で大どんでん返し!?</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261225015000 +0900" stop="20261225015500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11166">
+    <title lang="ja">プレビューOAB</title>
+    <desc lang="ja">OABのオススメ番組を紹介します!</desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261225015500 +0900" stop="20261225022500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11167">
+    <title lang="ja">musicる　TV</title>
+    <desc lang="ja">アーティストのリアルに密着!「ヒャダイン」「内田真礼」がお送りする音楽ドキュメント番組!</desc>
+    <category lang="ja">音楽</category>
+  </programme>
+  <programme start="20261225022500 +0900" stop="20261225025500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11168">
+    <title lang="ja">お買い物情報</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261225025500 +0900" stop="20261225032500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11169">
+    <title lang="ja">お買い物情報</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261225032500 +0900" stop="20261225032700 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11171">
+    <title lang="ja">天気予報</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261225032700 +0900" stop="20261225033000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11172">
+    <title lang="ja">クロージング</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261225033000 +0900" stop="20261225042000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11174">
+    <title lang="ja">サウンドバンパー</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261225042000 +0900" stop="20261225042300 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11175">
+    <title lang="ja">オープニング</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261225042300 +0900" stop="20261225045300 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11176">
+    <title lang="ja">お買い物情報</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261225045300 +0900" stop="20261225045500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11177">
+    <title lang="ja">天気予報</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261225045500 +0900" stop="20261225052500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11178">
+    <title lang="ja">お買い物情報</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261225052500 +0900" stop="20261225055000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11179">
+    <title lang="ja">グッド!モーニング　5時台[デ]</title>
+    <desc lang="ja">京成押上線の脱線事故 車両を切断して撤去へ▽スプレー強盗関与か…逃走車運転か男を逮捕▽民主改革の会解党へ▽トヨタ日産提携交渉(他)</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261225055000 +0900" stop="20261225060000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11180">
+    <title lang="ja">ANNニュース[字]</title>
+    <desc lang="ja">正確なニュース・情報をいち早くお伝えするANNニュース!テレビ朝日系列の放送局26局が総力をあげ、緻密な取材にもとづいたニュースを最新機材を駆使して放送します。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261225060000 +0900" stop="20261225080000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11181">
+    <title lang="ja">グッド!モーニング[デ][字]</title>
+    <desc lang="ja">京成押上線の脱線事故 車両を切断して撤去へ▽スプレー強盗関与か…逃走車運転か男を逮捕▽民主改革の会解党へ▽トヨタ日産提携交渉(他)</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261225080000 +0900" stop="20261225095500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11182">
+    <title lang="ja">羽鳥慎一モーニングショー[字]</title>
+    <desc lang="ja">“年末寒波"襲来か!?列島各地で警報級大雪の恐れ!週末の予報は▽脱線事故の復旧続く 車両切断…再開めどは▽識者語る渋滞回避術</desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261225095500 +0900" stop="20261225102500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11183">
+    <title lang="ja">きっちりおじさんのてんやわんやクッキング【おせち 完結編】[字]</title>
+    <desc lang="ja">料理初心者の俳優・遠藤憲一が買い出しから盛り付けまですべて一人で行う様子に密着した“自炊ドキュメンタリー"</desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261225102500 +0900" stop="20261225104000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11184">
+    <title lang="ja">有働由美子の健康案内人![字]</title>
+    <desc lang="ja">月〜金曜まで、体の健康はもちろん!心も健やかに、頭もスッキリできるような情報をお届け
+簡単で楽しく、すぐに実践できる!今日1日をご機嫌に過ごせるテーマを特集!</desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261225104000 +0900" stop="20261225104500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11185">
+    <title lang="ja">天気予報</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261225104500 +0900" stop="20261225114500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11186">
+    <title lang="ja">大下容子ワイド!スクランブル[字]</title>
+    <desc lang="ja">防衛省 特別防衛監察で報告は▽逮捕の隊員が参加…近接戦闘同好会とは▽冬観光支える夜景遺産▽イーストウッド氏が描いた“人間の姿"(他)</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261225114500 +0900" stop="20261225120000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11187">
+    <title lang="ja">OAB・ANNニュース[字]</title>
+    <desc lang="ja">大分、そして全国の出来事をいち早くお伝えします。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261225120000 +0900" stop="20261225130000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11188">
+    <title lang="ja">大下容子ワイド!スクランブル[字]</title>
+    <desc lang="ja">防衛省 特別防衛監察で報告は▽逮捕の隊員が参加…近接戦闘同好会とは▽冬観光支える夜景遺産▽イーストウッド氏が描いた“人間の姿"(他)</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261225130000 +0900" stop="20261225133000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11189">
+    <title lang="ja">徹子の部屋　羽鳥慎一&amp;玉川徹[解][字]</title>
+    <desc lang="ja">〜“朝の顔"コンビがこれからの人生を黒柳に相談!?〜羽鳥慎一さん&amp;玉川徹さんが今日のゲストです。</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261225133000 +0900" stop="20261225134500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11190">
+    <title lang="ja">DAIGOも台所〜きょうの献立　何にする?〜ゲスト大泉洋!鶏きのこ炊き込みご飯[字]</title>
+    <desc lang="ja">冷蔵庫の食材管理もしながら、家族の好みや栄養バランス、肉・魚・野菜のローテーションも考えて献立を決めるのは本当に大変…日々の料理の悩みにこたえる献立を提案!</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261225134500 +0900" stop="20261225134900 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11191">
+    <title lang="ja">お買い物情報</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261225134900 +0900" stop="20261225155000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11192">
+    <title lang="ja">大改造!!劇的ビフォーアフター　難問山積み狭小住宅「6人で15坪の家」匠どうする?[字][再]</title>
+    <desc lang="ja">東京都練馬区にある築60年建坪15坪の狭小物件。3世代6人家族が快適に暮らしたいという、難問山積み「6人で15坪の家」を“狭小空間の航海士"こと匠が劇的に大改造!</desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261225155000 +0900" stop="20261225160500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11193">
+    <title lang="ja">スーパーJチャンネル[字]</title>
+    <desc lang="ja">井澤健太朗、森山みなみ、三山賀子が「暮らし」につながる「きょうの出来事」をお伝えします。
+どこよりもまっすぐにニュースを深掘りします!</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261225160500 +0900" stop="20261225163000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11194">
+    <title lang="ja">ANNスーパーJチャンネル[字]</title>
+    <desc lang="ja">井澤健太朗、森山みなみ、三山賀子が「暮らし」につながる「きょうの出来事」をお伝えします。
+どこよりもまっすぐにニュースを深掘りします!</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261225163000 +0900" stop="20261225231000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11195">
+    <title lang="ja">ミュージックステーション　SUPER　LIVE　豪華60組!重大発表も!![デ][字]</title>
+    <desc lang="ja">クリスマスに涙のサプライズ…超重大発表は19時半頃!40年分の感謝届けます!
+中森明菜、槇原敬之、M!LK、Mrs. GREEN APPLE、Snow Man…豪華60組集結!隠し衝撃ゲストも!</desc>
+    <category lang="ja">音楽</category>
+  </programme>
+  <programme start="20261225231000 +0900" stop="20261225231500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11196">
+    <title lang="ja">天気予報</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261225231500 +0900" stop="20261226001500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11197">
+    <title lang="ja">61人が大集合!熱狂ジュニア[字]</title>
+    <desc lang="ja">東西ジュニア61人が集結!真剣勝負から豪華パフォーマンスまで見どころ満載の1時間!</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261226001500 +0900" stop="20261226002500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11198">
+    <title lang="ja">ANNニュース[字]</title>
+    <desc lang="ja">正確なニュース・情報をいち早くお伝えするANNニュース!テレビ朝日系列の放送局26局が総力をあげ、緻密な取材にもとづいたニュースを最新機材を駆使して放送します。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261226002500 +0900" stop="20261226004000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11199">
+    <title lang="ja">熱冬!高校バスケ デイリーハイライト 〜SoftBank ウインターカップ2026〜[字]</title>
+    <desc lang="ja">高校バスケ最高峰の大会『SoftBank ウインターカップ2026』
+試合をダイジェストで伝えるほか、高校生たちの思いなど日本で一番“熱い冬"をお届け!</desc>
+    <category lang="ja">スポーツ</category>
+  </programme>
+  <programme start="20261226004000 +0900" stop="20261226014000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11200">
+    <title lang="ja">千鳥の相席食堂　新企画!「&amp;」がつく芸人ロケ決戦▽ノブ&amp;フッキーVS新喜劇コンビ[字]</title>
+    <desc lang="ja">「&amp;芸人」ロケ頂上決戦
+▽芸歴35年ノブ&amp;フッキー(秘)伝説モノマネ
+▽新喜劇ヤンシー&amp;マリコンヌ迷走ピンロケ
+▽大悟「ここ最近で一番腹抱えて笑いました」</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261226014000 +0900" stop="20261226014500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11201">
+    <title lang="ja">夢、ワクワクたてもの</title>
+    <desc lang="ja">大分県内の素敵な建物にまつわる建設秘話など、聞いてワクワクする"たてもの"情報をお届け!</desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261226014500 +0900" stop="20261226021500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11202">
+    <title lang="ja">ワールドプロレスリング</title>
+    <desc lang="ja">新日本プロレス春の最強戦士決定トーナメントNEW JAPAN CUP!今年は新時代のエース候補たちが時代をかけて争う!ウルフアロンも初エントリーで因縁の極悪軍団と1回戦!</desc>
+    <category lang="ja">スポーツ</category>
+  </programme>
+  <programme start="20261226021500 +0900" stop="20261226024500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11203">
+    <title lang="ja">お買い物情報</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261226024500 +0900" stop="20261226031500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11204">
+    <title lang="ja">お買い物情報</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261226031500 +0900" stop="20261226031700 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11205">
+    <title lang="ja">天気予報</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261226031700 +0900" stop="20261226032000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11206">
+    <title lang="ja">クロージング</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261226032000 +0900" stop="20261226041500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11210">
+    <title lang="ja">サウンドバンパー</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261226041500 +0900" stop="20261226041800 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11211">
+    <title lang="ja">オープニング</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261226041800 +0900" stop="20261226044800 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11212">
+    <title lang="ja">お買い物情報</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261226044800 +0900" stop="20261226045000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11213">
+    <title lang="ja">天気予報</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261226045000 +0900" stop="20261226052000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11214">
+    <title lang="ja">お買い物情報</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261226052000 +0900" stop="20261226055000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11215">
+    <title lang="ja">お買い物情報</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261226055000 +0900" stop="20261226060000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11216">
+    <title lang="ja">ANNニュース[字][手]</title>
+    <desc lang="ja">正確なニュース・情報をいち早くお伝えするANNニュース!テレビ朝日系列の放送局26局が総力をあげ、緻密な取材にもとづいたニュースを最新機材を駆使して放送します。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261226060000 +0900" stop="20261226080000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11217">
+    <title lang="ja">グッド!モーニング[デ][字]</title>
+    <desc lang="ja">過去最大151兆円超 来年度予算案閣議決定…防衛費や成長投資に▽自衛官死亡で特別監察初期報告で小泉大臣は▽再び寒波襲来に警戒(他)</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261226080000 +0900" stop="20261226093000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11218">
+    <title lang="ja">朝だ!生です旅サラダ 高橋克典が父の故郷秋田の魅力再発見&amp;藤木直人コレうま参戦[デ][字]</title>
+    <desc lang="ja">海外・国内の豪華な旅から、気軽な温泉旅や身近な日帰り旅まで…幅広い旅のスタイルを提案する情報番組。毎週素敵なゲストが登場!</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261226093000 +0900" stop="20261226100000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11219">
+    <title lang="ja">題名のない音楽会「上野耕平×山中惇史×石若駿 同世代ソリストトリオの音楽会」[字]</title>
+    <desc lang="ja">サクソフォン奏者の上野耕平、ピアニストの山中惇史、打楽器奏者の石若駿による、異色のトリオが登場!
+同世代の3人が、ジャンルを超えた新時代の音楽を奏でます!</desc>
+    <category lang="ja">音楽</category>
+  </programme>
+  <programme start="20261226100000 +0900" stop="20261226110000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11220">
+    <title lang="ja">ポツンと一軒家　秘境に住む母から料理人息子へ先祖代々伝わる命の水と自家製そば[字][再]</title>
+    <desc lang="ja">衛星写真で発見!“何でこんな所に?"という場所にポツンと建つ一軒家を日本全国大捜索!</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261226110000 +0900" stop="20261226114500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11221">
+    <title lang="ja">孤独のグルメ Season11　#6「東京都目黒区池尻大橋の豚のうす切鉄板焼」</title>
+    <desc lang="ja">松重豊主演・孤独のグルメSeason11!今回は「池尻大橋」。アンティークショップでの仕事を終えた五郎は、商店街で鉄板焼きの看板を見つける。</desc>
+    <category lang="ja">ドラマ</category>
+  </programme>
+  <programme start="20261226114500 +0900" stop="20261226120000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11222">
+    <title lang="ja">ANNニュース[字]</title>
+    <desc lang="ja">正確なニュース・情報をいち早くお伝えするANNニュース!テレビ朝日系列の放送局26局が総力をあげ、緻密な取材にもとづいたニュースを最新機材を駆使して放送します。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261226120000 +0900" stop="20261226131000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11223">
+    <title lang="ja">れじゃぐる▽圧倒的迫力!今年の食べ納め背徳グルメ9選▽罪悪感より食欲が勝つ!</title>
+    <desc lang="ja">今年の食べ納めに圧倒的な迫力の背徳グルメ9選を特集!チーズや肉をふんだんに使った豪快料理や高さ45センチの巨大パフェなど罪悪感さえ楽しむ禁断グルメが続々登場!</desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261226131000 +0900" stop="20261226141000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11224">
+    <title lang="ja">出川哲朗の充電させてもらえませんか?【明石家さんま】新潟縦断(後編)</title>
+    <desc lang="ja">■ひぇー!明石家さんまが3年ぶりにキター!■絶好調の"お笑い怪獣"と新潟縦断122キロ!</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261226141000 +0900" stop="20261226150500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11225">
+    <title lang="ja">あっちこっちAぇ!【大分旅】4人で癒やしの温泉&amp;聖地でからあげ巡り</title>
+    <desc lang="ja">Aぇ! groupが日本中あっちこっちでお手伝いをしながら、ふれあい旅!お手伝いを通じてよ
+り愛されるグループを目指す!</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261226150500 +0900" stop="20261226151000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11226">
+    <title lang="ja">そらぽがみたい!</title>
+    <desc lang="ja">OABのおススメ番組を紹介します!!</desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261226151000 +0900" stop="20261226163000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11227">
+    <title lang="ja">ウチワケ社会　サンリオピューロランド・DAISO・スシロー・明治に潜入取材!</title>
+    <desc lang="ja">会える・撮れる・浸れるをキーワードにサンリオピューロランドを調査●スシローの美味しい理由●DAISOの100円均一を可能にする戦略●きしたかのが明治の心臓部に潜入</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261226163000 +0900" stop="20261226170000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11228">
+    <title lang="ja">クレヨンしんちゃん　【迷探偵シリムズだゾ】(他)[デ][解][字]</title>
+    <desc lang="ja">探偵のシリムズ(しんのすけ)と助手のワトンソ(ぶりぶりざえもん)は仕事がなく暇を持て余してた...そんな中、突然響いたおねいさんの叫び声。これは難事件かそれとも...</desc>
+    <category lang="ja">アニメ／特撮</category>
+  </programme>
+  <programme start="20261226170000 +0900" stop="20261226173000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11229">
+    <title lang="ja">ドラえもん　【あとからアルバム】【月面クレーターを滑っちゃえ!】[デ][字]</title>
+    <desc lang="ja">ドラえもんの顔に落書きした犯人は?【あとからアルバム】のび太がスケートボードの大技に挑戦!【月面クレーターを滑っちゃえ!】大みそかSPは12/31(木)あさ8時から!</desc>
+    <category lang="ja">アニメ／特撮</category>
+  </programme>
+  <programme start="20261226173000 +0900" stop="20261226175500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11230">
+    <title lang="ja">ANNスーパーJチャンネル[字]</title>
+    <desc lang="ja">警報級の大雪で各地は…最新情報(他)</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261226175500 +0900" stop="20261226180000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11231">
+    <title lang="ja">天気予報</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261226180000 +0900" stop="20261226215400 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11232">
+    <title lang="ja">池上彰のニュースそうだったのか!!　池上彰からの挑戦状!あなたの常識アップデート[字]</title>
+    <desc lang="ja">イマドキの帰省は「セパレート」!?今年チョコやコーヒー、卵はなぜ値上がりした!?日本がGDPで6位に落ちる!?…意外と知らない最新情報にアップデート!</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261226215400 +0900" stop="20261226225300 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11233">
+    <title lang="ja">サタデーステーション[字]</title>
+    <desc lang="ja">生放送だからできる“LIVE感"を大切に、週末だからできる“注目ニュース"の掘り下げと“週末も動いているニュース"を速報で高島彩キャスターが分かりやすくお伝えします</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261226225300 +0900" stop="20261226225600 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11234">
+    <title lang="ja">天気予報</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261226225600 +0900" stop="20261226230000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11235">
+    <title lang="ja">プレビューOAB</title>
+    <desc lang="ja">OABのオススメ番組を紹介します!</desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261226230000 +0900" stop="20261226233000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11236">
+    <title lang="ja">キョコロヒー　傑作選[字]</title>
+    <desc lang="ja">齊藤京子とヒコロヒーによる凸凹トークバラエティ。</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261226233000 +0900" stop="20261227000000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11237">
+    <title lang="ja">[終]#ゾンビさがしてます　#12【イマニメーション】[デ][字]</title>
+    <desc lang="ja">地下神殿で明らかになった真実を胸に、アキたちは次なる目的地、海へ!　父親が残した思いを知ったアキは、この世界で何を選ぶのかーー。</desc>
+    <category lang="ja">アニメ／特撮</category>
+  </programme>
+  <programme start="20261227000000 +0900" stop="20261227001500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11238">
+    <title lang="ja">熱冬!高校バスケ デイリーハイライト 〜SoftBank ウインターカップ2026〜[字]</title>
+    <desc lang="ja">高校バスケ最高峰の大会『SoftBank ウインターカップ2026』
+試合をダイジェストで伝えるほか、高校生たちの思いなど日本で一番“熱い冬"をお届け!</desc>
+    <category lang="ja">スポーツ</category>
+  </programme>
+  <programme start="20261227001500 +0900" stop="20261227003000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11239">
+    <title lang="ja">大野タカシと○○の夜分、おじゃまします。</title>
+    <desc lang="ja">大野タカシが自由気ままにいろんなことをやってみたりみなかったりする番組。常にテンション高めでうるさいので、夜分におじゃましてすみません。</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261227003000 +0900" stop="20261227012500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11240">
+    <title lang="ja">ぼる部屋[字]中洲の夜景を眺め屋形船で水炊き▽注目の香椎スイーツ</title>
+    <desc lang="ja">中洲の夜景を眺めながら船の上で夜ご飯!屋形船であったか水炊きを堪能▽田辺の福岡スイーツ散歩は香椎へ!田辺が今一番注目するスイーツとは?</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261227012500 +0900" stop="20261227014500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11241">
+    <title lang="ja">永野&amp;くるまのひっかかりニーチェ　部活のマネージャーにひっかかる</title>
+    <desc lang="ja">世の中のありとあらゆる「なんだか妙にひっかかる事」について論じまくる!</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261227014500 +0900" stop="20261227024500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11242">
+    <title lang="ja">照英が行く!日本全国チャレンジの旅　#7、#10</title>
+    <desc lang="ja">スポーツ万能で肉体派&amp;人情派タレント、照英さんが日本各地を旅します!行く先々で身体を張って、その土地にちなんだ様々なジャンルのものにチャレンジしてもらいます!</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261227024500 +0900" stop="20261227024700 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11243">
+    <title lang="ja">天気予報</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261227024700 +0900" stop="20261227025000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11244">
+    <title lang="ja">クロージング</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261227025000 +0900" stop="20261227044000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11246">
+    <title lang="ja">サウンドバンパー</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261227044000 +0900" stop="20261227044300 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11247">
+    <title lang="ja">オープニング</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261227044300 +0900" stop="20261227044500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11248">
+    <title lang="ja">天気予報</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261227044500 +0900" stop="20261227051500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11249">
+    <title lang="ja">お買い物情報</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261227051500 +0900" stop="20261227054500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11250">
+    <title lang="ja">お買い物情報</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261227054500 +0900" stop="20261227055000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11251">
+    <title lang="ja">プレビューOAB</title>
+    <desc lang="ja">OABで放送される注目&amp;オススメ番組を紹介します!!</desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261227055000 +0900" stop="20261227080000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11252">
+    <title lang="ja">グッド!モーニング[デ][字]</title>
+    <desc lang="ja">けさ知っておきたいニュースを独自目線でわかりやすく伝えます。「お天気検定」、「ニュース検定」、「エンタメ検定」にも挑戦しよう!</desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261227080000 +0900" stop="20261227083000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11253">
+    <title lang="ja">よ〜い!スターと!トビダスクール　しなこ&amp;MADAMADA!ピカピカアワード2026[デ][字]</title>
+    <desc lang="ja">竹下☆ぱらだいす、しなこ、MADAMADAによる全く新しい学園エンターテインメント!誰もが持っている&lt;自分だけのスター性&gt;を見つけるために「よ〜い!スターと!」</desc>
+    <category lang="ja">趣味／教育</category>
+  </programme>
+  <programme start="20261227083000 +0900" stop="20261227090000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11254">
+    <title lang="ja">名探偵プリキュア! #47 また逢う日まで[デ][字]</title>
+    <desc lang="ja">「探偵」のプリキュアが誕生!!そのナゾ!キュアット解決!</desc>
+    <category lang="ja">アニメ／特撮</category>
+  </programme>
+  <programme start="20261227090000 +0900" stop="20261227093000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11255">
+    <title lang="ja">仮面ライダーマイス　第16話「マイスの願い」[デ][字]</title>
+    <desc lang="ja">人々を守るため戦う十二支同盟。
+お嬢様のために戦う仮面ライダーマイス。
+新たな仮面ライダーの神話が始まる!</desc>
+    <category lang="ja">アニメ／特撮</category>
+  </programme>
+  <programme start="20261227093000 +0900" stop="20261227100000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11256">
+    <title lang="ja">角醒ハンター　オメガホーン　第22話「集え!自由とエゴの町!」[デ][字]</title>
+    <desc lang="ja">PROJECT R.E.D.第二弾　エゴの声を上げろ!
+ハンタータイム　スタート!</desc>
+    <category lang="ja">アニメ／特撮</category>
+  </programme>
+  <programme start="20261227100000 +0900" stop="20261227110000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11257">
+    <title lang="ja">ハカってみた★猛毒スズメバチVS最強駆除ハンター命がけの激闘…ハチの恐怖実態</title>
+    <desc lang="ja">【猛毒スズメバチ命がけの駆除SP】3人の最強ハンター…駆除した巣の重量ガチバトル!毒液を目に噴射&amp;服の隙間から侵入で絶叫&amp;軽井沢に凶暴イノシシが大量出没…捕獲成功</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261227110000 +0900" stop="20261227114500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11258">
+    <title lang="ja">大人の教養　あいまいコトバ</title>
+    <desc lang="ja">相手を傷つけたくない、でも本音は伝えたい。
+現代を生きる大人たちに必要なスキル「あいまいコトバ」を学ぶ番組です!</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261227114500 +0900" stop="20261227115000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11259">
+    <title lang="ja">天気予報</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261227115000 +0900" stop="20261227120000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11260">
+    <title lang="ja">ANNニュース[字]</title>
+    <desc lang="ja">正確なニュース・情報をいち早くお伝えするANNニュース!テレビ朝日系列の放送局26局が総力をあげ、緻密な取材にもとづいたニュースを最新機材を駆使して放送します。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261227120000 +0900" stop="20261227125500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11261">
+    <title lang="ja">探偵!ナイトスクープ【高校最後の挑戦】長縄跳びで1位になりたい![解]</title>
+    <desc lang="ja">今日も3つの依頼に応えて笑いと感動を届けます▽体育祭の長縄跳びで1位になりたい!▽絶対に抜けないワインのコルク▽孤独を救ってくれたおっちゃんを探して</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261227125500 +0900" stop="20261227132500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11262">
+    <title lang="ja">新婚さんいらっしゃい!　中学時代の美術教師と元教え子が結婚!両親も涙の完結編[解][字]</title>
+    <desc lang="ja">中学時代の美術教師と元教え子が13歳差婚!中学生だった妻に「ご飯行きたい!」と言われ「高校卒業してからね」と学生生活の充実を願った夫。両親も涙…2週連続放送完結編</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261227132500 +0900" stop="20261227135500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11263">
+    <title lang="ja">華丸丼と大吉麺【感動回!?ゲストが祖母と訪れたうなぎ店が閉店…直前に再訪】[字]</title>
+    <desc lang="ja">今回はゲスト横澤夏子と、横澤が上京後住んだ街・亀戸へ。当時近所に住んでいた祖母と訪れたうなぎ屋さんが老朽化に伴い、まもなく閉店。思い出の店へ駆け込む感動回!?</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261227135500 +0900" stop="20261227145500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11264">
+    <title lang="ja">高校バスケ日本一決定戦 決勝直前SP　〜SoftBank ウインターカップ2026〜[字]</title>
+    <desc lang="ja">高校バスケの集大成となる『SoftBank ウインターカップ2026』。大会は終盤に突入し、日本一争いはさらに激しさを増す!高校の頂点をつかむのは…!?</desc>
+    <category lang="ja">スポーツ</category>
+  </programme>
+  <programme start="20261227145500 +0900" stop="20261227152500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11265">
+    <title lang="ja">1泊家族　絶景田舎で自給自足〜愛媛県西条市[字][再]</title>
+    <desc lang="ja">若者が住みたい田舎町として人気!愛媛県西条市の自給自足ファミリーに密着▼家族は地元農家の救世主!この地に住む驚き理由とは?▼調味料は0円&amp;物々交換も…(秘)生活</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261227152500 +0900" stop="20261227172500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11266">
+    <title lang="ja">朝メシまで。　特別編</title>
+    <desc lang="ja">これまでの放送で反響が大きかった行列店ぞくぞく!地元で愛され続ける人情店…そこに隠された感動物語とは!?真夜中から行う仕込み作業に朝メシまで徹底密着!!</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261227172500 +0900" stop="20261227173000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11267">
+    <title lang="ja">そらぽがみたい!</title>
+    <desc lang="ja">OABのおススメ番組を紹介します!!</desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261227173000 +0900" stop="20261227175500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11268">
+    <title lang="ja">ANNスーパーJチャンネル[字]</title>
+    <desc lang="ja">正確なニュース・情報をいち早くお伝えするANNニュース!テレビ朝日系列の放送局26局が総力をあげ、緻密な取材にもとづいたニュースを最新機材を駆使して放送します。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261227175500 +0900" stop="20261227180000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11269">
+    <title lang="ja">プレビューOAB</title>
+    <desc lang="ja">OABのオススメ番組を紹介します!</desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261227180000 +0900" stop="20261227180400 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11270">
+    <title lang="ja">とことんつくる大分の夢 〜私たちの羅針盤〜[再]</title>
+    <desc lang="ja">OABの羅針盤となるMVV(Mission・Vision・Value)を広くお伝えするため、2分間のムービーを制作!「とことんつくる大分の夢」をMissionに、OABがめざす姿とは?</desc>
+    <category lang="ja">ドキュメンタリー／教養</category>
+  </programme>
+  <programme start="20261227180400 +0900" stop="20261227205600 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11271">
+    <title lang="ja">ポツンと一軒家 3時間SP! 世界自然遺産・白神山地!マタギが作った熊の湯温泉とは!?[字]</title>
+    <desc lang="ja">衛星写真で発見!“何でこんな所に?"という場所にポツンと建つ一軒家を日本全国大捜索!</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261227205600 +0900" stop="20261227223000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11272">
+    <title lang="ja">有働Times　年末SP[字]</title>
+    <desc lang="ja">日曜夜、有働由美子が視聴者をおもてなし!ニュースのナゼを独自視点で徹底深掘り▽千々岩官邸キャップ解説▽週末スポーツを超速報!▽片岡信和“ピアノ弾き語り天気"</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261227223000 +0900" stop="20261227233000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11273">
+    <title lang="ja">M-1グランプリ2026　アナザーストーリー[字]</title>
+    <desc lang="ja">M-1史上最大の冬の嵐!22代王者・豪快キャプテンと敗者復活組・ちゃんぴおんず、密着カメラが追った魂の記録。</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261227233000 +0900" stop="20261228003000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11274">
+    <title lang="ja">お笑い証券取引所　生放送ネタバトル!“有望株"芸人…誰が一番おもしろい?[字]</title>
+    <desc lang="ja">生放送で勝者が決定!新感覚青田買いお笑いバトル!“有望株"芸人…誰が一番おもしろい?ネクストブレイク芸人たちの、もうひとつのアナザーストーリー!</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261228003000 +0900" stop="20261228004500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11275">
+    <title lang="ja">熱冬!高校バスケ デイリーハイライト 〜SoftBank ウインターカップ2026〜[字]</title>
+    <desc lang="ja">高校バスケ最高峰の大会『SoftBank ウインターカップ2026』
+女子は「決勝」進出チームが決定!男子は「準決勝」へ!!</desc>
+    <category lang="ja">スポーツ</category>
+  </programme>
+  <programme start="20261228004500 +0900" stop="20261228014500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11276">
+    <title lang="ja">ボケもツッコミもできる最強芸人　スイッチGP[字]</title>
+    <desc lang="ja">さまぁ〜ずが審査員の笑いの祭典!
+「ボケ」も「ツッコミ」もどちらも行うお笑い新競技で実力派芸人8名が激突!</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261228014500 +0900" stop="20261228015000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11277">
+    <title lang="ja">SOLD　OUT</title>
+    <desc lang="ja">気になるアーティスト情報、最新曲、ヒット曲、コンサート、アルバムなど音楽を中心とした情報がいっぱい!　チケット先行販売予約もあります!</desc>
+    <category lang="ja">音楽</category>
+  </programme>
+  <programme start="20261228015000 +0900" stop="20261228023000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11278">
+    <title lang="ja">熊プロのイケメロパラダイス</title>
+    <desc lang="ja">紅しょうが熊元プロレスの単独冠番組第2弾!
+「イケメンにメロつきたい」「普段男性に聞けないイヤーンなあの話を聞きたい」
+熊プロが欲望をただただ叶えるバラエティ!</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261228023000 +0900" stop="20261228023200 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11279">
+    <title lang="ja">天気予報</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261228023200 +0900" stop="20261228023500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11280">
+    <title lang="ja">クロージング</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261228023500 +0900" stop="20261228042000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11281">
+    <title lang="ja">※放送休止</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261228042000 +0900" stop="20261228042300 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11282">
+    <title lang="ja">オープニング</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261228042300 +0900" stop="20261228042500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11283">
+    <title lang="ja">天気予報</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261228042500 +0900" stop="20261228045500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11284">
+    <title lang="ja">お買い物情報</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261228045500 +0900" stop="20261228052500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11285">
+    <title lang="ja">お買い物情報</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261228052500 +0900" stop="20261228055000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11286">
+    <title lang="ja">グッド!モーニング　5時台[デ]</title>
+    <desc lang="ja">けさ知っておきたいニュースを独自目線でわかりやすく伝えます。依田さんの「お天気検定」、「ニュース検定」、「エンタメ検定」にも挑戦しよう!</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261228055000 +0900" stop="20261228060000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11287">
+    <title lang="ja">ANNニュース[字]</title>
+    <desc lang="ja">正確なニュース・情報をいち早くお伝えするANNニュース!テレビ朝日系列の放送局26局が総力をあげ、緻密な取材にもとづいたニュースを最新機材を駆使して放送します。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261228060000 +0900" stop="20261228080000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11288">
+    <title lang="ja">グッド!モーニング[デ][字]</title>
+    <desc lang="ja">けさ知っておきたいニュースを独自目線でわかりやすく伝えます。依田さんの「お天気検定」、「ニュース検定」、「エンタメ検定」にも挑戦しよう!</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261228080000 +0900" stop="20261228095500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11289">
+    <title lang="ja">羽鳥慎一モーニングショー[字]</title>
+    <desc lang="ja">羽鳥慎一が毎日の様々なニュースを、分かりやすくお伝えします。暮らしをよりよくする情報はもちろん、難しいことは何が問題なのか、パネルを駆使して読み解きます。</desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261228095500 +0900" stop="20261228102500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11290">
+    <title lang="ja">ちょっとタビ好キ　▽2023年総集編</title>
+    <desc lang="ja">前川清&amp;えとう窓口のタビ好キ師弟コンビが“旅手形"に刻まれたキーワードを頼りにふれあい珍道中を繰り広げる“笑顔まんてんタビ好キ"の短縮版。ほっこり笑顔で幸せ家族</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261228102500 +0900" stop="20261228104000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11291">
+    <title lang="ja">有働由美子の健康案内人![字]</title>
+    <desc lang="ja">月〜金曜まで、体の健康はもちろん!心も健やかに、頭もスッキリできるような情報をお届け
+簡単で楽しく、すぐに実践できる!今日1日をご機嫌に過ごせるテーマを特集!</desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261228104000 +0900" stop="20261228104500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11292">
+    <title lang="ja">天気予報</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261228104500 +0900" stop="20261228114500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11293">
+    <title lang="ja">大下容子ワイド!スクランブル[字]</title>
+    <desc lang="ja">スタジオの気鋭の識者たちが、視聴者に知っておいてもらいたい情報、抱いている疑問を深掘り解説!</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261228114500 +0900" stop="20261228120000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11294">
+    <title lang="ja">ANNニュース[字]</title>
+    <desc lang="ja">正確なニュース・情報をいち早くお伝えするANNニュース!テレビ朝日系列の放送局26局が総力をあげ、緻密な取材にもとづいたニュースを最新機材を駆使して放送します。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261228120000 +0900" stop="20261228130000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11295">
+    <title lang="ja">大下容子ワイド!スクランブル[字]</title>
+    <desc lang="ja">スタジオの気鋭の識者たちが、視聴者に知っておいてもらいたい情報、抱いている疑問を深掘り解説!</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261228130000 +0900" stop="20261228133000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11296">
+    <title lang="ja">徹子の部屋　タモリ[字]</title>
+    <desc lang="ja">〜故郷を後にしたあの頃…“花の都"東京の印象は?〜タモリさんが今日のゲストです。</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261228133000 +0900" stop="20261228134500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11297">
+    <title lang="ja">DAIGOも台所〜きょうの献立　何にする?〜ゲスト大泉洋!ジンギスカンパーティ[字]</title>
+    <desc lang="ja">冷蔵庫の食材管理もしながら、家族の好みや栄養バランス、肉・魚・野菜のローテーションも考えて献立を決めるのは本当に大変…日々の料理の悩みにこたえる献立を提案!</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261228134500 +0900" stop="20261228141500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11298">
+    <title lang="ja">お買い物情報</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261228141500 +0900" stop="20261228161500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11299">
+    <title lang="ja">路線バスで鬼ごっこ!　〜バス旅マスター太川から逃げ切れ〜冬の静岡決戦!</title>
+    <desc lang="ja">太川陽介がずっと鬼!さらに鬼に捕まったら即アウトの「バス旅鬼ごっこ対決旅」が開幕!静岡を舞台に名所名物を満喫しながら5人の猛者たちは太川から逃げ切れるのか?</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261228161500 +0900" stop="20261228164300 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11300">
+    <title lang="ja">1泊家族　離島に住む家族!全島民11人…小さな島の秘密[字][再]</title>
+    <desc lang="ja">全島民11人…大分県の小さな離島に住む家族に1泊!スーパー、コンビニなし、通学は船で…驚きの生活▼最高齢は92歳!実は11人は全員●●だった…衝撃の秘密とは</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261228164300 +0900" stop="20261228164800 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11301">
+    <title lang="ja">OABニュース</title>
+    <desc lang="ja">大分県で起こった出来事を正確に速く、情報を発信します。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261228164800 +0900" stop="20261228175000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11302">
+    <title lang="ja">スーパーJチャンネル[字]</title>
+    <desc lang="ja">井澤健太朗、森山みなみ、三山賀子が「暮らし」につながる「きょうの出来事」をお伝えします。
+どこよりもまっすぐにニュースを深掘りします!</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261228175000 +0900" stop="20261228181500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11303">
+    <title lang="ja">ANNスーパーJチャンネル[字]</title>
+    <desc lang="ja">井澤健太朗、森山みなみ、三山賀子が「暮らし」につながる「きょうの出来事」をお伝えします。
+どこよりもまっすぐにニュースを深掘りします!</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261228181500 +0900" stop="20261228190000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11304">
+    <title lang="ja">スーパーJチャンネル[字]</title>
+    <desc lang="ja">井澤健太朗、森山みなみ、三山賀子が「暮らし」につながる「きょうの出来事」をお伝えします。
+どこよりもまっすぐにニュースを深掘りします!</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261228190000 +0900" stop="20261228220000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11305">
+    <title lang="ja">帰れマンデー見っけ隊!!　3時間SP 大泉洋&amp;ムロツヨシ&amp;坂本冬美&amp;一路真輝 参戦[字]</title>
+    <desc lang="ja">大泉洋&amp;ムロツヨシ&amp;坂本冬美&amp;一路真輝が参戦!!東京進出・北海道の人気チェーン店『食べれま店』&amp;人気の『湘南鎌倉三社詣ルート』で開運守りと名物グルメ探し!</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261228220000 +0900" stop="20261229000000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11306">
+    <title lang="ja">ロンドンハーツ　2時間SP　芸人スポーツテスト年末決戦…売れっ子20名ガチバトル!![字]</title>
+    <desc lang="ja">ロンハー『芸人スポーツテスト』
+芸人20名が白熱のスポーツバトルを繰り広げる!!</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261229000000 +0900" stop="20261229001000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11307">
+    <title lang="ja">ANNニュース[字]</title>
+    <desc lang="ja">正確なニュース・情報をいち早くお伝えするANNニュース!テレビ朝日系列の放送局26局が総力をあげ、緻密な取材にもとづいたニュースを最新機材を駆使して放送します。</desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261229001000 +0900" stop="20261229002500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11308">
+    <title lang="ja">熱冬!高校バスケ デイリーハイライト 〜SoftBank ウインターカップ2026〜[字]</title>
+    <desc lang="ja">高校バスケ最高峰の大会『SoftBank ウインターカップ2026』
+女子「決勝」、男子「準決勝」の熱き戦いを!!</desc>
+    <category lang="ja">スポーツ</category>
+  </programme>
+  <programme start="20261229002500 +0900" stop="20261229015500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11309">
+    <title lang="ja">爆笑問題の検索ちゃんプラス　ネタ祭り2026[字]</title>
+    <desc lang="ja">★豪華芸人集結★ネタの祭典!!爆笑問題、東京03、バイきんぐ、ナイツ、真空ジェシカ、ダウ90000、たくろう、ウエストランド、ななまがりらの最強コント&amp;漫才!!</desc>
+    <category lang="ja">バラエティ</category>
+  </programme>
+  <programme start="20261229015500 +0900" stop="20261229032500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11310">
+    <title lang="ja">見えない傷あと〜JR脱線事故20年〜</title>
+    <desc lang="ja">JR福知山線脱線事故。見えない傷あと 乗客106人が犠牲に… "生き残った人たち"の20年</desc>
+    <category lang="ja">ドキュメンタリー／教養</category>
+  </programme>
+  <programme start="20261229032500 +0900" stop="20261229032700 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11311">
+    <title lang="ja">天気予報</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261229032700 +0900" stop="20261229033000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11312">
+    <title lang="ja">クロージング</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261229033000 +0900" stop="20261229042000 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11313">
+    <title lang="ja">サウンドバンパー</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261229042000 +0900" stop="20261229042300 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11314">
+    <title lang="ja">オープニング</title>
+    <desc lang="ja"> </desc>
+  </programme>
+  <programme start="20261229042300 +0900" stop="20261229045300 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11315">
+    <title lang="ja">お買い物情報</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+  <programme start="20261229045300 +0900" stop="20261229045500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11316">
+    <title lang="ja">天気予報</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">ニュース／報道</category>
+  </programme>
+  <programme start="20261229045500 +0900" stop="20261229052500 +0900" channel="OAB.jp" broadcast="terrestrial" service-id="61472" event-id="11317">
+    <title lang="ja">お買い物情報</title>
+    <desc lang="ja"> </desc>
+    <category lang="ja">情報／ワイドショー</category>
+  </programme>
+</tv>
